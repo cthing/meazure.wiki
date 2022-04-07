@@ -3,8 +3,6 @@
 :toclevels: 3
 = Meazure User Guide
 
-toc::[]
-
 == Topics [[topics]]
 
 === General [[topic_general]]
@@ -74,7 +72,7 @@ Extensive online help is available for Meazure. There are a number of ways to ac
 
 *F1 Help* - Context sensitive help is available by pressing F1 when over the area for which help is needed.
 
-*What's This (Shift F1)* - Detailed context sensitive help is available from the *>What;s This* item on the
+*What's This (Shift F1)* - Detailed context sensitive help is available from the *>What's This* item on the
 *Help* menu or by pressing *Shift+F1*. When this form of help is selected, the cursor changes to an arrow with
 a question mark. Move the cursor over the item for which help is needed and click the mouse.
 
