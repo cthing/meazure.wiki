@@ -1,1 +1,346 @@
-Under construction...
+:toc:
+:toc-placement!:
+:toclevels: 3
+= Meazure User Guide
+
+toc::[]
+
+== Topics [[topics]]
+
+=== General [[topic_general]]
+
+==== Meazure Overview [[topic_overview]]
+
+Meazure is a tool for easily measuring and capturing portions of the screen. Tasks
+such as <<task_measure_window, measuring the size of a window>>,
+<<task_capture, capturing an image>>, <<task_measure_pixel_color, determining the color of a pixel>>,
+and <<task_measure_screen_size_resolution, determining the screen size>> and resolution can all be
+easily accomplished using Meazure.
+
+Meazure provides a number of different types of tools for measuring and capturing the screen:
+
+* <<topic_cursor_tool, Cursor Tool>>
+* <<topic_point_tool, Point Tool>>
+* <<topic_line_tool, Line Tool>>
+* <<topic_rectangle_tool, Rectangle Tool>>
+* <<topic_circle_tool, Circle Tool>>
+* <<topic_angle_tool, Angle Tool>>
+* <<topic_window_tool, Window Tool>>
+
+The measurement tools provide a number of key features including:
+
+* <<task_arbitrary_capture, Capture>> of arbitrary portions of the screen (Rectangle Tool, Circle Tool,
+  and Window Tool)
+* Display of measurements in a variety of <<topic_measurement_units, units>>
+* Measurement using the mouse of keyboard including <<task_move_crosshair, fine adjustment>>
+
+In addition to the tools listed above, a set of <<topic_rulers, rulers>> and a <<topic_grid, grid>> can be placed on the
+screen. A <<topic_magnifier, magnifier>> is also provided to help position the measurement tools and to read the color
+of screen pixels.
+
+Meazure remembers the settings for all measurement tools between runs of the program. In addition, Meazure allows you to
+save the tool positions to a file. These files, called <<topic_profiles, profiles>>, can be used to represent an alternate
+screen size or a required image size.
+
+==== Launching Meazure [[topic_launching]]
+
+There are a number of ways to launch the Meazure program.
+
+*Start Menu* - The most common way to start Meazure is to select the Meazure executable from the Start menu.
+
+*Meazure Icon* - Double clicking the Meazure desktop icon will launch the program.
+
+*Profile File* - Double clicking a profile file (a file with an _.mea_ suffix) will launch the Meazure program.
+Similarly, dragging a profile file and dropping it on the Meazure program icon will run the program and load the profile. 
+
+*Position Log File* - Double clicking a position log file (a file with an _.mpl_ suffix) will launch the Meazure program.
+Similarly, dragging a position log file and dropping it on the Meazure program icon will run the program and load the positions. 
+
+*Command Line* - Meazure can be launched from the command prompt. The command line syntax is:
+-----------------
+meazure [profile]
+-----------------
+
+===== Run Once
+
+Only one copy of Meazure may be run at a time. If Meazure is already running when an attempt is made to run a second copy,
+the first copy will be restored if minimized and brought to the foreground.
+
+==== Online Help [[topic_help]]
+
+Extensive online help is available for Meazure. There are a number of ways to access help.
+
+*Contents* - The table of contents for the online help can be accessed by selecting the *Contents* item on the *Help* menu.
+
+*F1 Help* - Context sensitive help is available by pressing F1 when over the area for which help is needed.
+
+*What's This (Shift F1)* - Detailed context sensitive help is available from the *>What;s This* item on the
+*Help* menu or by pressing *Shift+F1*. When this form of help is selected, the cursor changes to an arrow with
+a question mark. Move the cursor over the item for which help is needed and click the mouse.
+
+*About Meazure* - Version and contact information for the Meazure program is available from the *About Meazure*
+item on the *Help* menu. You can also make a financial contribution from the About dialog.
+
+=== Coordinates [[topic_coordinates]]
+
+to be written...
+
+==== Multiple Display Screens [[topic_multiple_displays]]
+
+to be written...
+
+==== Origin Marker [[topic_origin_marker]]
+
+to be written...
+
+==== Inverting the Y-Axis [[topic_inverting_y]]
+
+to be written...
+
+==== Moving the Origin [[topic_moving_origin]]
+
+to be written...
+
+=== Customization [[topic_customization]]
+
+to be written...
+
+==== Customizing Program Layout [[topic_customize_layout]]
+
+to be written...
+
+==== Preferences [[topic_preferences]]
+
+to be written...
+
+==== Resolution Calibration [[topic_resolution_calibration]]
+
+to be written...
+
+==== Ruler Preferences [[topic_ruler_prefs]]
+
+to be written...
+
+==== Tools Preferences [[topic_tools_prefs]]
+
+to be written...
+
+==== Precision Preferences [[topic_precision_prefs]]
+
+to be written...
+
+==== Custom Units [[topic_custom_units]]
+
+to be written...
+
+==== Advanced Preferences [[topic_advanced_prefs]]
+
+to be written...
+
+==== Screen Grid Spacing [[topic_grid_spacing]]
+
+to be written...
+
+==== Always Visible [[topic_always_visible]]
+
+to be written...
+
+=== Measurement [[topic_measurement]]
+
+to be written...
+
+==== Measurement Tools Overview [[topic_measurement_overview]]
+
+to be written...
+
+==== Crosshair [[topic_crosshair]]
+
+to be written...
+
+==== Cursor Tool [[topic_cursor_tool]]
+
+to be written...
+
+==== Point Tool [[topic_point_tool]]
+
+to be written...
+
+==== Line Tool [[topic_line_tool]]
+
+to be written...
+
+==== Rectangle Tool [[topic_rectangle_tool]]
+
+to be written...
+
+==== Circle Tool [[topic_circle_tool]]
+
+to be written...
+
+==== Angle Tool [[topic_angle_tool]]
+
+to be written...
+
+==== Window Tool [[topic_window_tool]]
+
+to be written...
+
+==== Rulers [[topic_rulers]]
+
+to be written...
+
+==== Screen Grid [[topic_grid]]
+
+to be written...
+
+==== Measurement Units [[topic_measurement_units]]
+
+to be written...
+
+=== Profiles and Position Logging [[topic_logging]]
+
+to be written...
+
+==== Position Logging [[topic_position_logging]]
+
+to be written...
+
+==== Profiles [[topic_profiles]]
+
+to be written...
+
+==== Sample Profiles [[topic_sample_profiles]]
+
+to be written...
+
+=== Program Layout [[topic_layout]]
+
+to be written...
+
+==== Meazure Program Layout [[topic_program_layout]]
+
+to be written...
+
+==== Menus [[topic_menus]]
+
+to be written...
+
+==== Toolbar [[topic_toolbar]]
+
+to be written...
+
+==== Tool Information Section [[topic_tool_information_section]]
+
+to be written...
+
+==== Screen Information Section [[topic_screen_information_section]]
+
+to be written...
+
+==== Magnifier [[topic_magnifier]]
+
+to be written...
+
+==== Status Bar [[topic_status_bar]]
+
+to be written...
+
+=== Screen Capture [[topic_screen_capture]]
+
+to be written...
+
+== Tasks [[tasks]]
+
+to be written...
+
+=== Customization Tasks [[task_customization]]
+
+to be written...
+
+==== Hiding a Section of the Program [[task_hide_section]]
+
+to be written...
+
+==== Hiding the Floating Data Windows [[task_hide_data_windows]]
+
+to be written...
+
+==== Changing the Colors of the Crosshairs [[task_crosshair_color]]
+
+to be written...
+
+==== Changing the Color of the Measurement Tool Lines [[task_line_color]]
+
+to be written...
+
+==== Changing the Position of the Rulers [[task_ruler_position]]
+
+to be written...
+
+==== Changing the Colors of the Rulers [[task_ruler_color]]
+
+to be written...
+
+==== Using a Difference Screen Resolution [[task_resolutions]]
+
+to be written...
+
+=== Measurement Tasks [[task_measurement]]
+
+to be written...
+
+==== Selecting a Measurement Tool [[task_select_tool]]
+
+to be written...
+
+==== Measuring the Position of a Point [[task_measure_point]]
+
+to be written...
+
+==== Measuring the Distance Between Two Points [[task_measure_distance]]
+
+to be written...
+
+==== Measuring the Size of an Image [[task_measure_image]]
+
+to be written...
+
+==== Measuring the Size of a Window [[task_measure_window]]
+
+to be written...
+
+==== Measuring an Arbitrary Angle [[task_measure_angle]]
+
+to be written...
+
+==== Moving a Crosshair One Pixel [[task_move_crosshair]]
+
+to be written...
+
+==== Determining the Size and Resolution of the Screen [[task_measure_screen_size_resolution]]
+
+to be written...
+
+==== Determining the Color of a Pixel [[task_measure_pixel_color]]
+
+to be written...
+
+==== Changing Coordinate Systems [[task_change_coord_system]]
+
+to be written...
+
+==== Saving the Position of a Measurement Tool [[task_save_positions]]
+
+to be written...
+
+=== Screen Capture Tasks [[task_capture]]
+
+to be written...
+
+==== Capturing an Arbitrary Portion of the Screen [[task_arbitrary_capture]]
+
+to be written...
+
+==== Capturing the Content of a Window [[task_window_capture]]
+
+to be written...
