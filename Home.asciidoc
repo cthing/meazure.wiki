@@ -1,5 +1,3 @@
-:toc:
-:toc-placement!:
 :toclevels: 3
 = Meazure User Guide
 
