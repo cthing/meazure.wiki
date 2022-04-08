@@ -166,47 +166,334 @@ new location.
 
 === Customization [[topic_customization]]
 
-to be written...
-
 ==== Customizing Program Layout [[topic_customize_layout]]
 
-to be written...
+The layout of the Meazure program window can be customized to display only the information
+you require. Each section of the program window can be individually hidden to reduce the visual footprint of the program.
+
+The following items can be selected from the *View* menu and toggle the display of the respective sections. Meazure
+remembers which sections have been hidden so that they remain hidden in subsequent runs of the program.
+
+*Toolbar* - toggles the display of program <<topic_toolbar, toolbar>>.
+
+image::images/AppNoToolbar.png[Toolbar hidden, 237, 583]
+
+*Tool Info* - toggles the display of the <<topic_tool_information_section, tool information section>>.
+
+image::images/AppNoToolInfo.png[Tool info hidden, 237, 435]
+
+*Screen Info* - toggles the display of the <<topic_screen_information_section, screen information section>>.
+
+image::images/AppNoScreenInfo.png[Screen info hidden, 236, 542]
+
+*Magnifier* - toggles the display of the <<topic_manifier, magnifier window>>.
+
+image::images/AppNoMag.png[Magnifier hidden, 236, 348]
+
+*Status Bar* - toggles the display of the <<topic_status_bar, status bar>>.
+
+image::images/AppNoStatus.png[Status bar hidden, 237, 589]
+
+*Collapse/Expand* - Hides all sections to provide a minimal visual footprint. If hidden, restores the original section layout.
+
+image::images/AppMinimal.png[Collapsed, 237, 51]
+
+Note that the <<topic_menus, menu bar>> cannot be hidden.
 
 ==== Preferences [[topic_preferences]]
 
-to be written...
+image::images/CalibrationPref.png[Preferences, 346, 307]
+
+The preferences dialog allows various aspects of the Meazure program to be customized.
+To display the preferences dialog select the *Preferences* item from the *Edit* menu.
+Preferences are grouped into tabbed sections each focused on one major aspect of the Meazure program.
+
+<<topic_resolution_calibration, Calibration>> - Allows the operating system reported screen resolution to be overridden.
+
+<<topic_ruler_prefs, Rulers>> - Sets the position and appearance of the rulers.
+
+<<topic_tools_prefs, Tools>> - Set the appearance of measurement tool lines and crosshairs. Also allows the position
+data window attached to the measurement tools to be turned off.
+
+<<topic_precision_prefs, Precision>> - Set the number of decimal places to display for each type of measurement in
+each set of units.
+
+<<topic_custom_units, Custom Units>> - Define a set of custom measurement units.
+
+<<topic_advanced_prefs, Advanced>> - Allows a startup profile to be specified.
 
 ==== Resolution Calibration [[topic_resolution_calibration]]
 
-to be written...
+image::images/CalibrationPref.png[Resolution calibration, 346, 307]
+
+Meazure obtains position information from the computer operating system. This information is reported to
+Meazure in pixel units. To display measurements in <<topic_measurement_units, units>> other than pixels,
+Meazure must convert from pixels using the screen resolution. By default, Meazure uses the screen
+resolution reported by the operating system. However, this value is inaccurate because it does not reflect
+the physical dimensions of your display screen(s). Meazure allows you manually determine an accurate
+resolution for each display screen connected to your system. It is highly recommended that you calibrate
+Meazure the first time you use it and anytime you change a screen's pixel dimensions (e.g. going from
+1024 by 768 to 1280 by 1024 pixels).
+
+To access the resolution calibration panel select the *Preferences* item on the *Edit* menu then select
+the *Calibration* tab on the Preferences dialog.
+
+The resolution calibration panel displays the calibration state for the screen on which it is displayed.
+In a multiple screen environment, the calibration panel must be dragged to the screen whose resolution
+is to be calibrated. The identification of the screen is displayed with the title of the calibration panel frame.
+
+The resolution calibration panel allows you to select whether to use the operating system values for the
+horizontal and vertical screen resolutions or to use a manual setting of these values. It is highly
+recommended that you select the manual setting. Before describing the calibration process, the following
+terms need to be defined:
+
+*Screen Resolution* - The resolution is the number of pixels per inch or centimeter along the screen. The
+screen can have a different resolution in the horizontal and vertical directions (e.g. 90 pixels/inch by 96 pixels/inch).
+
+*Screen Size* - The size of the screen is the number of pixels in the horizontal and vertical
+directions (e.g. 1280 by 1024 pixels).
+
+*Screen Dimensions* - The screen dimensions are the length in inches or centimeters in the horizontal and vertical
+directions (e.g. 13 inches by 10 inches).
+
+There are three methods for manually setting the screen resolution: direct resolution entry, direct dimension entry,
+or slider calibration. To use any of these methods select *Set manually*. The resolution can be calibrated using
+either English or Metric units. Use the inch and centimeter radio buttons to select the units to use for calibration.
+This selection affects only the calibration units and does not change the measurement units.
+
+*Direct resolution entry* - If you know the exact screen resolution, use this method to directly enter the horizontal
+and vertical values using the *Rx* and *Ry* text fields. Resolution values must be specified in pixels per inch or
+pixels per centimeter depending on the calibration units selected.
+
+*Direct dimension entry* - Using a ruler, you can measure the horizontal and vertical dimensions of the screen.
+You can then enter these dimension values using the *W* and *H* text fields. The dimension values must be specified
+in inches or centimeters depending on the calibration units selected.
+
+*Slider measurement* - This method uses a ruler in conjunction with the horizontal and vertical sliders on the
+panel to set the resolution. Place a ruler on the screen and align it with the zero position on one of the
+sliders. If resolution calibration is being performed in inches, move the slider until it points to the one inch
+mark on the ruler. For metric calibration, move the slider until is points to the two centimeter mark on the ruler.
+Repeat this process for the remaining slider.
+
+++++
+<img src="images/ScreenInfoCal.png" width="236" height="109" hspace="10" vspace="5" align="right" alt="Screen information">
+++++
+Note that when the operating system resolution is used, a warning button appears on the
+<<topic_screen_information_section, Screen Information section>> of the program display.
+Pressing this button displays the resolution calibration panel.
 
 ==== Ruler Preferences [[topic_ruler_prefs]]
 
-to be written...
+image::images/RulersPref.png[Ruler preferences, 346, 307]
+
+Meazure provides <a href="Rulers.htm">rulers</a> that can be displayed on the screen.
+The background and border colors and opacity of the rulers can be changed from
+their defaults. The opacity can be changed from 100% (completely opaque) to 20% (nearly transparent).
+
+To access the ruler preferences panel select the *Preferences* item on the *Edit* menu then
+select the *Rulers* tab on the Preferences dialog.
 
 ==== Tools Preferences [[topic_tools_prefs]]
 
-to be written...
+image::images/ToolsPref.png[Tool preferences, 346, 307]
+
+Meazure allows the appearance of the measurement <<topic_measurement_overview, tools>> to be customized.
+The following measurement tool characteristics can be customized.
+
+* *Line Color* - The color for all lines can be specified using the color dialog displayed when the Color
+button is pressed. The lines effected include those using in the Line, Rectangle, Circle, Angle and Window
+tools, as well as those used in the grid. Pressing the Default button restores the original color.
+
+* *Crosshair Background Color* - The background color for the <<topic_crosshair, crosshairs>> can be
+specified using the color dialog displayed when the Background button is pressed. Pressing the Default
+button restores the original color.
+
+* *Crosshair Border Color* - The color for the lines at the edges of the crosshairs can be specified using
+the color dialog displayed when the Border button is pressed. Pressing the Default button restores the original
+color.
+
+* *Crosshair Highlight Color* - When the pointer is over a crosshair, the highlight color replaces the
+background color of the crosshair. This highlight color can be specified using the color dialog displayed
+when the Highlight button is pressed. Pressing the Default button restores the original color.
+
+* *Opacity* - The opacity of the crosshairs and data window can be set using the opacity slider. An opacity
+of 100% means that the crosshairs and data window are completely opaque (i.e. the underlying image does not
+show through). An opacity of zero results in completely transparent objects.
+
+++++
+<img src="images/Cursor.gif" width="78" height="52" hspace="10" vspace="5" align="right" alt="Data window">
+++++
+* *Data Window* - Uncheck the box to hide the data windows associated with the measurement tools. The data
+windows pop up when the pointer moves over a tool's crosshair.
+
+++++
+<img src="images/OriginMarkerDefault.gif" width="38" height="38" hspace="10" vspace="5" align="right" alt="Default origin marker">
+++++
+* *Origin Marker* - Uncheck the box to hide the <a href="OriginMarker.htm">marker</a> that identifies the
+location of the origin of the coordinate system.
+
+To access the tools preferences panel select the *Preferences* item on the *Edit* menu then select the *Tools*
+tab on the Preferences dialog.
 
 ==== Precision Preferences [[topic_precision_prefs]]
 
-to be written...
+image::images/PrecisionPref.png[Precision preferences, 346, 307]
+
+The number of decimal places displayed for each measurement in each set of units can be
+configured using the Precision panel on the Preferences dialog. From zero to six decimal
+places may be selected for each measurement type. To change a precision, first select the set of
+units, then specify the number of decimal places to display for each type of measurement. For
+example, selecting "in" units and entering three in both the W and H text fields specifies
+that width and height measurements in inch units should be displayed using three decimal
+places (e.g. 0.125).
+
+Two types of units can be selected: linear and angular. All positions, lengths and resolutions
+are specified using linear units (e.g. inches, points). All angles are specified using
+angular units (e.g. degrees). Selecting a linear set of units, enables the text fields that
+correspond to linear measurements. Similarly, selecting an angular set of units, enables only
+those text fields that correspond to angular measurements. Note that custom units are only
+available for linear measurements. The measurement type text fields are:
+
+* *X, Y* - Precisions for position measurements (e.g. X1, Y1)
+* *W, H, D* - Precisions for length measurements
+* *Rx, Ry* - Precisions for resolution measurements
+* *Ar* - Precision for area measurements
+* *A* - Precision for angle measurements
+
+To restore all precisions for a given set of units back to their original settings, press the
+*Default* button.
+
+To access the precision preferences panel select the *Preferences* item on the *Edit* menu then
+select the *Precision* tab on the Preferences dialog. The precision panel can also be accessed
+from the <<topic_custom_units, Custom Units>> preferences panel using the *Set Display Precision*
+button.
 
 ==== Custom Units [[topic_custom_units]]
 
-to be written...
+image::images/CustomUnitsPref.png[Custom units, 346, 307]
+
+===== Overview
+
+The Meazure program provides a number of measurement units. However, it may be desirable
+to perform measurements using a set of units that Meazure does not provide. For example,
+when measuring distances on an online map, it may be useful to use the map's scale to provide
+measurements in miles. This can be accomplished using Meazure's custom units capability.
+
+A custom unit of measure consists of a name for the units and a scale factor. The Meazure
+program stores these parameters so that the custom units are remembered between runs of the
+program.
+
+To access the custom units preferences panel, select the *Define Custom* item from the
+*Units* menu. THe panel can also be accessed by selecting the *Preferences* item on the
+*Edit* menu then select the *Custom Units* tab on the Preferences dialog.
+
+===== Naming
+
+The first step in creating custom units is naming the units. Enter the full name for the
+units in the top text field. This name is used on the Units menu to identify the units. The
+name can be up to 16 characters. In the Abbreviation text field, enter a two letter abbreviation
+for the units (e.g. mi for miles). The abbreviation is used to identify the units on the
+<<topic_tool_information_section, Tool Information>> and
+<<topic_screen_information_section, Screen Information>> sections.
+
+===== Scale Factor
+
+Once a name and abbreviation for the custom units have been entered, the scale factor section
+of the panel will be enabled. The scale factor is used to convert the custom units to and from
+a set of units already known to Meazure. The scale factor can be applied directly to pixel
+measurements or can be applied to a resolution independent set of units such as inches. The scale
+factor is applied in the following manner depending on the text field selected.
+
+*Pixel-based*: `length~custom~ = length~px~ / scale factor~px~ ~per~ ~custom~`
+
+*Inch-based*: `length~custom~ = length~px~ / resolution~px~ ~per~ ~in~ / scale factor~in~ ~per~ ~custom~`
+
+*Centimeter-based*: `length~custom~ = length~px~ / resolution~px~ ~per~ ~in~ * 2.54~cm~ ~per~ ~in~ / scale factor~cm~ ~per~ ~custom~`
+
+Note that accurate measurement using custom units based on inches or centimeters depends on the
+accuracy of the screen resolution used in the conversion. To ensure accurate measurements,
+<<topic_resolution_calibration, calibrate the screen resolution>> for your system.
+
+===== Display Precision
+
+It is likely that you will need to specify the number of decimal places to display for custom
+units measurements. To set the precision of these measurements, press the Set Display Precision
+button. This will display the <<topic_precision_prefs, Precision>> preference panel allowing
+you to specify the number of decimal places to display for each type of custom units measurement.
+
+===== Using the Custom Units
+
+Once custom units have been defined, they can be used by selecting name of the units on the *Units*
+menu. The name on the *Units* menu corresponds to the name entered on the Custom Units panel. Once
+the custom units are selected, the abbreviation for the units is displayed beside each measurement
+text field on the <<topic_tool_information_section, Tool Information>> and
+<<topic_screen_information_section, Screen Information>> sections.
+
+===== Deleting Custom Units
+
+If custom units have been defined and are no longer needed, they can be deleted by pressing
+the Clear Units button on the Custom Units preference panel.
+
+===== Example
+
+For example, an online map uses a scale of 0.5 inch equals 1 mile and we want to perform measurements
+in miles. Select the *Define Custom* item on the *Units* menu. The Custom Units preference panel is
+displayed. Enter *Miles* for the name of the units and enter *mi* for the abbreviation. The scale
+factor portion of the panel is now enabled. Since the scale factor is based on inches, select the middle
+radio button. Enter the scale factor 0.5 since half an inch is equal to one mile. Press the display
+precision button and adjust the number of decimal places to display as needed. Press OK to close the
+preferences dialog. Finally, select the *Miles* item that now appears in the *Units* menu to perform
+measurements in miles.
 
 ==== Advanced Preferences [[topic_advanced_prefs]]
 
-to be written...
+image::images/AdvancedPref.png[Advanced preferences, 346, 307]
+
+To access the advanced preferences panel select the *Preferences* item on the *Edit* menu then select
+the *Advanced* tab on the Preferences dialog.
+    
+===== Startup Profile
+
+When the Meazure program terminates, it saves its preference settings and the configuration of all tools.
+Upon startup, Meazure reads these preferences and configurations so that the program appears exactly
+as it was left. Meazure allows the configuration of the tools to be saved to a file called a
+<<topic_profiles, profile>>. You can load a profile anytime while running Meazure. You can also specify a
+profile to be loaded automatically when Meazure starts up. The Advanced preferences panel provides a text
+field for you to enter the pathname of a startup profile. 
+    
+===== Master Reset
+
+The Meazure program is highly configurable and it is possible to get to a point where it may be
+desirable to restore the program's original configuration. The Advanced preferences panel provides
+a Master Reset button to restore the default program configuration. Pressing the Master Reset button
+displays a confirmation dialog. If the reset is confirmed, all program settings are returned to
+their original values including the appearance of the measurement tools. Note that following a reset
+the position of the measurement tools is not changed but the selected tool is changed to the Cursor tool.
 
 ==== Screen Grid Spacing [[topic_grid_spacing]]
 
-to be written...
+++++
+<img src="images/GridDialog.png" width="182" height="199" hspace="10" vspace="5" align="left" alt="Screen grid spacing dialog">
+++++
+A <<topic_grid, rectangular grid>> can be overlaid on the screen to assist in measurement.
+The size of the grid rectangles can be adjusted using the Screen Grid Spacing dialog. To
+display the dialog select the *Screen Grid Spacing* item on the *Tools* menu.
+
+When the Screen Grid Spacing dialog is displayed, the <<topic_grid, screen grid>> will also be displayed
+regardless of whether it was originally displayed. When the dialog is closed, the screen grid will removed
+if it was not originally displayed.
+
+The grid spacing is always specified using pixels. The spacing can be set on the
+horizontal and vertical directions independently or they can be linked to form
+a square grid by checking the Link box at the bottom of the dialog. To set a spacing
+either enter a pixel value in one of the text fields or use the up/down buttons next to the
+text field. The minimum grid spacing is 10 pixels and the maximum spacing is 4000 pixels.
 
 ==== Always Visible [[topic_always_visible]]
 
-to be written...
+By default Meazure and its tools run as the topmost window. This means that they cannot be obscured
+by other windows on the screen. If you do not want this behavior, deselect the *Always Visible* item
+on the *View* menu.
 
 === Measurement [[topic_measurement]]
 
