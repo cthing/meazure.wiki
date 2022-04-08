@@ -116,7 +116,7 @@ resolution (e.g. inches) are accurate.
 ==== Origin Marker [[topic_origin_marker]]
 
 ++++
-<img src="images/OriginMarkerDefault.gif" width="38" height="38" style="float: left; margin: 5px 10px 5px 0;" alt="Default origin marker">
+<img src="images/OriginMarkerDefault.gif" width="38" height="38" hspace="10" vspace="5" align="left" alt="Default origin marker">
 ++++
 The Meazure program marks the current location of the origin of the coordinate system
 using the marker shown on the left. The origin is located at the point where the vertical
@@ -124,25 +124,18 @@ and horizontal lines meet. The horizontal line designates the x-axis with the po
 direction extending to the right from the origin. The vertical line designates the y-axis
 with the positive direction extending downward from the origin.
 ++++
-<span style="clear: both;"></span>
-++++
-
-++++
-<img src="images/OriginMarkerInverted.gif" width="38" height="38" style="float: left; margin: 5px 10px 5px 0;" alt="Inverted origin marker">
+<img src="images/OriginMarkerInverted.gif" width="38" height="38" hspace="10" vspace="5" align="left" alt="Inverted origin marker">
 ++++
 Note that if the <<topic_inverting_y, y-axis is inverted>>, the origin marker changes its orientation
 so that the positive y-axis extends upward from the origin as shown in the second figure on the
 left. If the <<topic_moving_origin, origin is moved>>, the marker moves to the new origin.
 The origin marker can be hidden using the <<topic_tools_prefs, Tools Preferences>>.
-++++
-<span style="clear: both;"></span>
-++++
 
 ==== Inverting the Y-Axis [[topic_inverting_y]]
 
 ++++
-<img src="images/DefaultCoords.gif" width="116" height="98" style="float: left; margin: 5px 10px 5px 0;" alt="Default coordinate system">
-<img src="images/InvertedY.gif" width="116" height="98" style="float: right; margin: 5px 0px 5px 10px;" alt="Inverted coordinate system">
+<img src="images/DefaultCoords.gif" width="116" height="98" hspace="10" vspace="5" align="left" alt="Default coordinate system">
+<img src="images/InvertedY.gif" width="116" height="98" hspace="10" vspace="5" align="right" alt="Inverted coordinate system">
 ++++
 The Windows screen coordinate system has its origin in the upper left corner of the
 screen with the positive x-axis pointing to the right and the positive y-axis pointing
@@ -153,14 +146,11 @@ with the positive x-axis pointing to the right and the positive y-axis pointing 
 
 If the <<topic_origin_marker, origin marker>> is displayed, its orientation reflects
 the orientation of the y-axis.
-++++
-<span style="clear: both;"></span>
-++++
 
 ==== Moving the Origin [[topic_moving_origin]]
 
 ++++
-<img src="images/MoveOrigin.gif" width="116" height="98" style="float: left; margin: 5px 10px 5px 0;" alt="Moving origin">
+<img src="images/MoveOrigin.gif" width="116" height="98" hspace="10" vspace="5" align="left" alt="Moving origin">
 ++++
 The Windows screen coordinate system has its origin in the upper left corner of the
 screen with the positive x-axis pointing to the right and the positive y-axis pointing
@@ -173,9 +163,6 @@ position, select *Reset Origin* from the *View* menu.
 If the <<topic_origin_marker, origin marker>> is displayed, it is positioned at the
 current location of the origin. When the origin is moved, the origin marker moves to the
 new location.
-++++
-<span style="clear: both;"></span>
-++++
 
 === Customization [[topic_customization]]
 
