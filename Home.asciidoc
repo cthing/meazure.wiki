@@ -79,23 +79,92 @@ item on the *Help* menu. You can also make a financial contribution from the Abo
 
 === Coordinates [[topic_coordinates]]
 
-to be written...
-
 ==== Multiple Display Screens [[topic_multiple_displays]]
 
-to be written...
+image::images/MultipleScreens.gif[Multiple screens, 339, 158]
+    
+===== Overview
+
+The Meazure program supports systems with multiple display screens. The Windows operating system
+supports extending the desktop across multiple screens. When the desktop is extended across multiple
+screens, one screen must be designated as the primary screen. The upper left corner of the primary
+display screen contains the origin of the overall coordinate system. Windows refers to the virtual
+screen rectangle as the bounding rectangle that contains all screens. The above figure illustrates a
+system with two display screens arranged side by side. The screen on the right side is 1280 by 1024
+pixels and is designated the primary screen. The screen on the left is 1024 by 768 pixels. Notice
+that the x-axis coordinates are negative for the left display.
+    
+===== Measuring with Multiple Screens
+
+The Meazure program seamlessly measures across multiple screens. Depending on the relative
+orientation of the screens, the position coordinates may be negative. 
+    
+===== Screen Information
+
+The Meazure program always displays the <<topic_screen_information_section, size and resolution information>>
+for the screen containing the point being measured (e.g. the screen containing a crosshair that is
+being dragged). As the measuring point is moved between screens, the screen information is updated
+to reflect the current screen.
+    
+===== Screen Resolution Calibration
+
+In a multiple display screen environment, each screen has its own resolution. The Meazure program
+allows the resolution of each screen to be independently <<topic_resolution_calibration, calibrated>>.
+It is important to calibrate each display screen so that measurements dependent on the screen
+resolution (e.g. inches) are accurate.
 
 ==== Origin Marker [[topic_origin_marker]]
 
-to be written...
+[.float-group]
+--
+image::images/OriginMarkerDefault.gif[Default origin marke, 38, 38, float=left]
+The Meazure program marks the current location of the origin of the coordinate system
+using the marker shown on the left. The origin is located at the point where the vertical
+and horizontal lines meet. The horizontal line designates the x-axis with the positive x
+direction extending to the right from the origin. The vertical line designates the y-axis
+with the positive direction extending downward from the origin. Note that if the
+
+image::images/OriginMarkerInverted.gif[Inverted origin marke, 38, 38, float=left]
+<<topic_inverting_y, y-axis is inverted>>, the origin marker changes its orientation so
+that the positive y-axis extends upward from the origin as shown in the second figure on the
+left. If the <<topic_moving_origin, origin is moved>>, the marker moves to the new origin.
+The origin marker can be hidden using the <<topic_tools_prefs, Tools Preferences>>.
+--
 
 ==== Inverting the Y-Axis [[topic_inverting_y]]
 
-to be written...
+[.float-group]
+--
+image::images/DefaultCoords.gif[Default coordinate system, 116, 98, float=left]
+image::images/InvertedY.gif[Inverted coordinate system, 116, 98, float=right]
+The Windows screen coordinate system has its origin in the upper left corner of the
+screen with the positive x-axis pointing to the right and the positive y-axis pointing
+down. This is the default coordinate system used by Meazure. If you prefer using a
+more familiar coordinate system, select the *Invert Y* item on the *View* menu. This will
+position the origin of the coordinate system in the lower left corner of the screen
+with the positive x-axis pointing to the right and the positive y-axis pointing up.
+
+If the <<topic_origin_marker, origin marker>> is displayed, its orientation reflects
+the orientation of the y-axis.
+--
 
 ==== Moving the Origin [[topic_moving_origin]]
 
-to be written...
+[.float-group]
+--
+image::images/MoveOrigin.gif[Movingorigin, 116, 98, float=left]
+The Windows screen coordinate system has its origin in the upper left corner of the
+screen with the positive x-axis pointing to the right and the positive y-axis pointing
+down. This is the default coordinate system used by Meazure. If you prefer to have the
+origin of the coordinate system placed somewhere else on the screen, move Point 1 (cursor,
+crosshair, or window corner) to the desired position and either select the *Set Origin*
+item on the *View* menu or use the shortcut *Ctrl+A*. To restore the origin to its default
+position, select *Reset Origin* from the *View* menu.
+
+If the <<topic_origin_marker, origin marker>> is displayed, it is positioned at the
+current location of the origin. When the origin is moved, the origin marker moves to the
+new location.
+--
 
 === Customization [[topic_customization]]
 
