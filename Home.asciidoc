@@ -286,7 +286,7 @@ Pressing this button displays the resolution calibration panel.
 
 image::images/RulersPref.png[Ruler preferences, 346, 307]
 
-Meazure provides <a href="Rulers.htm">rulers</a> that can be displayed on the screen.
+Meazure provides <<topic_rulers, rulers>> that can be displayed on the screen.
 The background and border colors and opacity of the rulers can be changed from
 their defaults. The opacity can be changed from 100% (completely opaque) to 20% (nearly transparent).
 
@@ -329,7 +329,7 @@ windows pop up when the pointer moves over a tool's crosshair.
 ++++
 <img src="images/OriginMarkerDefault.gif" width="38" height="38" hspace="10" vspace="5" align="right" alt="Default origin marker">
 ++++
-* *Origin Marker* - Uncheck the box to hide the <a href="OriginMarker.htm">marker</a> that identifies the
+* *Origin Marker* - Uncheck the box to hide the <<topic_origin_marker, marker>> that identifies the
 location of the origin of the coordinate system.
 
 To access the tools preferences panel select the *Preferences* item on the *Edit* menu then select the *Tools*
@@ -497,55 +497,493 @@ on the *View* menu.
 
 === Measurement [[topic_measurement]]
 
-to be written...
-
 ==== Measurement Tools Overview [[topic_measurement_overview]]
 
-to be written...
+Meazure provides a number of tools for measuring and capturing objects on the screen. Each tool
+has its own unique characteristics and is designed for different measurement situations. This
+section provides an overview of the tools and links to the pages providing detailed information
+on each tool.
+
+++++
+<img src="images/CursorIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left"alt="Cursor tool">
+++++
+<<topic_cursor_tools, Cursor Tool>> - Tracks the position of the mouse cursor.
+
+++++
+<img src="images/PointIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Point tool">
+++++
+<<topic_point_tool, Point Tool>> - Provides a <<topic_crosshair, crosshair>> that can be positioned
+anywhere on the screen.
+
+++++
+<img src="images/LineIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Line tool">
+++++
+<<topic_line_tool, Line Tool>> - Provides two crosshairs connected by a straight line.
+
+++++
+<img src="images/RectIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rectangle tool">
+++++
+<<topic_rectangle_tool, Rectangle Tool>> - Provides two crosshairs connected by a rectangle. Use this tool to
+measure and <<topic_screen_capture, capture>> arbitrary portions of the screen.
+
+++++
+<img src="images/CircleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Circle tool">
+++++
+<<topic_circle_tool, Circle Tool>> - Provides two crosshairs, one at the center of a circle and the other on
+the circumference of the circle. Use this tool to measure radial distances on online maps. Arbitrary square
+portions of the screen can be <<topic_screen_capture, captured>> using this tool.
+
+++++
+<img src="images/AngleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Angle tool">
+++++
+<<topic_angle_tool, Angle Tool>> - Provides three crosshairs connected by two lines to form a protractor
+for measuring arbitrary angles on the screen.
+
+++++
+<img src="images/WindowIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Window tool">
+++++
+<<topic_window_tool, Window Tool>> - Measures the window under the  mouse cursor. Use this tool to measure
+and <<topic_screen_capture, capture>> windows and their child windows. 
+
+Only one of the above measurement tools can be selected at a time. The following tools can be used in
+conjunction with the above tools.
+
+++++
+<img src="images/RulerIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rulers">
+++++
+<<topic_rulers, Rulers>> - Places a horizontal and vertical ruler on the edge of the screen.
+
+++++
+<img src="images/GridIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Screen grid">
+++++
+<<topic_grid, Screen Grid>> - Overlays a rectangular grid on the screen.
 
 ==== Crosshair [[topic_crosshair]]
 
-to be written...
+++++
+<img src="images/CrossHair.gif" width="23" height="23" hspace="10" vspace="5" align="left" alt="Normal crosshair">
+++++
+The <<topic_point_tool, Point>>, <<topic_line_tool, Line>>, <<topic_rectangle_tool, Rectangle>>,
+<<topic_circle_tool, Circle>>, and <<topic_angle_tool, Angle>> tools use a crosshair to position
+the tool and perform measurements. The crosshair consists of four triangular sections pointing to an open center.
+All measurements are based at the center of the crosshair.
+
+===== Crosshair Visual States
+
+The crosshair can be in one of three visual states: Normal, Located and Find.
+
+++++
+<img src="images/CrossHair.gif" width="23" height="23" hspace="10" vspace="5" align="left" alt="Normal crosshair">
+++++
+*Normal* - If the mouse is not positioned over the crosshair, it is in the normal state. The crosshair will appear
+red under the default color scheme.
+
+++++
+<img src="images/CrossHairSel.gif" width="23" height="23" hspace="10" vspace="5" align="left" alt="Located crosshair">
+++++
+*Located* - If the mouse is positioned over the crosshair, it is in the located state. The crosshair will appear
+yellow under the default color scheme. In addition to a color change, the crosshair will display a data window
+indicating the current position of the crosshair. A tooltip may also appear indicating which measurement point
+the crosshair represents.
+
+++++
+<img src="images/CrossHairFlash.gif" width="23" height="23" hspace="10" vspace="5" align="left" alt="Find crosshair">
+++++
+*Find* - Sometimes it can be hard to find a tool on the screen. When a new tool is selected, it will flash its
+crosshairs between the normal and selected states for a few seconds to help you locate it. If you lose a tool
+after you have selected it, you can cause it to flash again by selecting *Find Crosshair* on the *Tools* menu or
+by using the shortcut *Ctrl+F*.
+
+===== Reading the Crosshair Position
+
+++++
+<img src="images/AppPositionInfo.png" width="236" height="186" hspace="10" vspace="5" align="left" alt="Crosshair position">
+++++
+The current position of a crosshair can be read in two places. The first is in the
+<<topic_tool_information_section, tool information section>> of the Meazure program window.
+The second place is the data window associated with the crosshair.
+++++
+<img src="images/DataWin.gif" width="111" height="56" hspace="10" vspace="5" align="right" alt="Data window">
+++++
+The data window is displayed when the mouse is placed over the crosshair. The <<topic_line_tool, Line>>
+and <<topic_rectangle_tool, Rectangle>> tools have two crosshairs called Point 1 and Point 2 respectively.
+The <<topic_circle_tool, Circle>> tool has two crosshairs called the Vertex at the center of the circle,
+and Point 1 on the circumference of the circle. The <<topic_angle_tool, Angle>> tool has three crosshairs
+called Point 1, Point 2, and Vertex. You can determine whether a crosshair is Point 1, 2 or the Vertex
+either by looking at the data window or the tooltip associated with the crosshair.
+
+===== Moving the Crosshair
+
+Measurements are taken by moving a crosshair to the desired position on the screen. There are four ways to
+move a crosshair: mouse dragging, text field positioning, fine positioning, and hotkey positioning.
+
+*Mouse dragging* - The fastest way to position a crosshair is by dragging it using the mouse. Position the
+mouse over the crosshair so that it is in the located state. Press the left mouse button and drag the
+crosshair to the desired position. The position of the crosshair will be continuously displayed and the
+<<topic_magnifier, magnifier window>> will display the area around the crosshair as it is being dragged.
+
+++++
+<img src="images/KeyboardPosition.png" width="120" height="66" hspace="10" vspace="5" align="right" alt="Keyboard positioning">
+++++
+*Text field positioning* - The crosshair can be positioned by entering a position in the text fields of
+<<topic_tool_information_section, tool information section>> of the program. After typing in the position,
+press Enter to move the crosshair to the new position.
+
+*Fine positioning* - To move the crosshair in single pixel increments use the up/down buttons located next
+to each position text field. The keyboard can also be used to move the crosshairs. Pressing *Ctrl+1*, *Ctrl+2*
+and/or *Ctrl+3* along with an arrow key will move the currently selected tool crosshair a single pixel. The
+number specifies the crosshair to move. Multiple crosshairs can be moved at the same time by pressing multiple
+numbers. For example, pressing *Ctrl+1+2* and the Up arrow moves the Point 1 and Point 2 crosshairs up one pixel.
+
+*Hotkey positioning* - The crosshair can be moved to the current location of the mouse pointer using *Ctrl+Shift+1*,
+*Ctrl+Shift+2* or *Ctrl+Shift+3*. The number specifies which crosshair to move in the currently selected tool.
+For example, if the Line tool is selected, pressing *Ctrl+Shift+2* moves the line's second position crosshair
+to the current mouse location. If the Angle tool is selected, pressing *Ctrl+Shift+3* moves the vertex of the
+angle to the current mouse location.
+    
+===== Hiding the Crosshair
+
+The display of the crosshair can be toggled either by selecting the *Hide Crosshairs* item on the *Tools*
+menu or by pressing *Ctrl+B*.
+    
+===== Changing the Crosshair Characteristics
+
+The colors, opacity and other characteristics of the crosshair and data window can be changed
+using the <<topic_tools_prefs, Tools panel>> on the Preferences dialog.
 
 ==== Cursor Tool [[topic_cursor_tool]]
 
-to be written...
+++++
+<img src="images/Cursor.gif" width="78" height="52" hspace="10" vspace="5" align="left" alt="Cursor tool">
+++++
+The cursor measurement tool allows you to track the position of the mouse cursor. Both the data window
+attached to the cursor and Meazure's <<topic_tool_information_section, tool information section>> will display
+the position of the cursor. Note that the position of the cursor cannot be changed using the position text fields.
+The <<topic_magnifier, magnifier window>> will show the area around the cursor as well as the color of the pixel
+currently under the cursor hotspot. The Cursor tool does not effect normal operation of the mouse cursor.
+
+image::images/CursorDisplay.png[Cursor tool display, 236, 270]
+
+++++
+<img src="images/CursorIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Cursor tool icon">
+++++
+To select the Cursor tool choose the *Cursor* item on the *Tools* menu or click on the Cursor tool icon on the
+<<topic_toolbar, toolbar>>.
 
 ==== Point Tool [[topic_point_tool]]
 
-to be written...
+++++
+<img src="images/CrossHair.gif" width="23" height="23" hspace="10" vspace="5" align="left" alt="Point tool">
+++++
+The point measurement tool allows you to position a <<topic_crosshair, crosshair>> anywhere on the
+screen and measure the position. Both the data window attached to the crosshair and Meazure's
+<<topic_tool_information_section, tool information section>> will display the position of the crosshair.
+The <<topic_magnifier, magnifier window>> will show the area around the crosshair as well as the color
+of the pixel at the center of the crosshair.
+
+image::images/PointDisplay.png[Point tool display, 236, 269]
+
+The mouse or keyboard can be used to position the crosshair. Fine adjustment can be made with the
+up/down buttons adjacent to the position text fields or pressing *Ctrl+1* and an arrow key.
+When using the mouse to drag the crosshair, the *Shift* key can be used to lock the motion of the crosshair
+to the horizontal or vertical directions. Press *Ctrl+Shift+1* to position the crosshair at the current
+location of the mouse pointer.
+
+++++
+<img src="images/PointIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Point tool icon">
+++++
+To select the Point tool choose the *Point* item on the *Tools* menu or click on the Point tool icon on the
+<<topic_toolbar, toolbar>>.
 
 ==== Line Tool [[topic_line_tool]]
 
-to be written...
+++++
+<img src="images/Line.gif" width="94" height="93" hspace="10" vspace="5" align="left" alt="Line tool">
+++++
+The line measurement tool allows you to position two <<topic_crosshair, crosshairs>> anywhere on the
+screen and measure the positions, distance and other information for the line connecting them. Both the data
+window attached to the crosshairs and Meazure's <<topic_tool_information_section, tool information section>>
+will display the measurement information. The <<topic_magnifier, magnifier window>> will show the
+area around the crosshair that is being moved as well as the color of the pixel at the center of the crosshair.
+
+image::images/LineDisplay.png[Line tool display, 236, 268]
+
+The tool information section displays the following measurements for the Line tool:
+
+* *X1, Y1* - The position of the Point 1 crosshair
+* *X2, Y2* - The position of the Point 2 crosshair
+* *W, H* - The width and height of the bounding rectangle for the line. `W = |X2 - X1| + 1`, `H = |Y2 - Y1| + 1`
+* *D* - The length of the line connecting the two crosshairs. `D = sqrt(W^2^ + H^2^)`
+++++
+<img src="images/AngleMeasure.gif" width="91" height="88" hspace="10" vspace="5" align="right" alt="Angle measurement">
+++++
+* *A* - The angle of the line relative to the x-axis. Using the default coordinate system, positive angles are
+measured clockwise from the positive x-axis to the line from Point 1 to Point 2
+* *As* - The aspect ratio of the bounding rectangle for the line. `As = W / H`
+* *Ar* - The area of the bounding rectangle for the line. `Ar = W * H`
+
+Note that the calculation of W, H, D and Ar is always performed in pixel units and the result is converted to
+the currently selected display units.
+
+The mouse or keyboard can be used to position the crosshairs. Fine adjustment can be made with the up/down
+buttons adjacent to the position text fields or pressing the *Ctrl+1* and/or *Ctrl+2* and an arrow key.
+When using the mouse to drag a crosshair, the *Shift* key can be used to lock the line to the horizontal or
+vertical direction. The entire line can be moved by pressing the *Ctrl* key while dragging one of the crosshairs.
+Press *Ctrl+Shift+1* to position the Point 1 crosshair at the current location of the mouse pointer. Similarly,
+use *Ctrl+Shift+2* to position the Point 2 crosshair at the mouse pointer location.
+
+++++
+<img src="images/LineIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Line tool icon">
+++++
+To select the Line tool choose the *Line* item on the *Tools* menu or click on the Line tool icon on the
+<<topic_toolbar, toolbar>>.
 
 ==== Rectangle Tool [[topic_rectangle_tool]]
 
-to be written...
+++++
+<img src="images/Rectangle.gif" width="105" height="128" hspace="10" vspace="5" align="left" alt="Rectangle tool">
+++++
+The rectangle measurement tool allows you to position two <<topic_crosshair, crosshairs>> anywhere
+on the screen and measure the enclosing rectangle. In addition,  the screen area bounded the rectangle can
+be <<topic_screen_capture, captured>> to the clipboard. Both the data window attached to the crosshairs and Meazure's
+<<topic_tool_information_section, tool information section>> will display the rectangle measurement information.
+The <<topic_magnifier, magnifier window>> will show the area around the crosshair that is being moved as well
+as the color of the pixel at the center of the crosshair.
+
+image::images/RectDisplay.png[Rectangle tool display, 236, 269]
+
+The tool information section displays the following measurements for the Rectangle tool:
+
+* *X1, Y1* - The position of the Point 1 crosshair
+* *X2, Y2* - The position of the Point 2 crosshair
+* *W, H* - The width and height of the rectangle. `W = |X2 - X1| + 1`, `H = |Y2 - Y1| + 1`
+* *D* - The length of the diagonal. `D = sqrt(W^2^ + H^2^)`
+++++
+<img src="images/AngleMeasure.gif" width="91" height="88" hspace="10" vspace="5" align="right" alt="Angle measurement">
+++++
+* *A* - The angle of the diagonal relative to the x-axis. Using the default coordinate system, positive angles are
+measured clockwise from the positive x-axis to the line from Point 1 to Point 2
+* *As* - The aspect ratio of the rectangle. `As = W / H`
+* *Ar* - The area of the rectangle. `Ar = W * H`
+
+Note that the calculation of W, H, D and Ar is always performed in pixel units and the result is converted to the currently
+selected display units.
+
+To capture the screen area bounded by the rectangle to the clipboard, select the *Copy Region* item from
+the *Edit* menu or press *Ctrl+R*.
+
+The mouse or keyboard can be used to position the crosshairs. Fine adjustment can be made with the
+up/down buttons adjacent to the position text fields or by pressing *Ctrl+1* and/or *Ctrl+2* and an arrow key.
+When using the mouse to drag a crosshair, the *Shift* key can be used to lock the motion to the horizontal or
+vertical direction. The entire rectangle can be moved by pressing the *Ctrl* key while dragging one of the crosshairs.
+Press *Ctrl+Shift+1* to position the Point 1 crosshair at the current location of the mouse pointer. Similarly,
+use *Ctrl+Shift+2* to position the Point 2 crosshair at the mouse pointer location.
+
+++++
+<img src="images/RectIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rectangle tool icon">
+++++
+To select the Rectangle tool choose the *Rectangle* item on the *Tools* menu or click on the Rectangle tool icon on
+the <<topic_toolbar, toolbar>>.
 
 ==== Circle Tool [[topic_circle_tool]]
 
-to be written...
+++++
+<img src="images/Circle.gif" width="114" height="114" hspace="10" vspace="5" align="left" alt="Circle tool">
+++++
+The circle measurement tool allows you to position two <<topic_crosshair, crosshairs>>, one
+marking the center of a circle and the other marking a point on the circumference of the circle. This
+tool is ideal for use with online maps. In addition, the screen area contained in the square bounding
+the circle can be <<topic_screen_capture, captured>> to the clipboard. Both the data window
+attached to the crosshairs and Meazure's <<topic_tool_information_section, tool information section>>
+will display the measurement information. The <<topic_magnifier, magnifier window>> will show the area
+around the crosshair that is being moved as well as the color of the pixel at the center of the crosshair.
+
+image::images/CircleDisplay.png" width="236" height="270" border="0" title="Circle Tool Display" alt="Circle tool display">
+
+The tool information section displays the following measurements for the Circle tool:
+
+* *XV, YV* - The position of the crosshair at the center of the circle
+* *X1, Y1* - The position of the Point 1 crosshair on the circumference of the circle
+* *W, H* - The width and height of the bounding square. `W = H = 2 * D`
+* *D* - The radius of the circle. `D = W / 2`
+++++
+<img src="images/AngleMeasure.gif" width="91" height="88" hspace="10" vspace="5" align="right" alt="Angle measurement">
+++++
+* *A* - The angle of the radius relative to the x-axis. Using the default coordinate system, positive angles
+are measured clockwise from the positive x-axis to the line from center of the circle to Point 1 on the circumference
+* *Ar* - The area of the circle. `Ar = pi * D^2^`
+
+Note that the calculation of W, H, D and Ar is always performed in pixel units and the result is converted
+to the currently selected display units.
+
+To capture the screen area bounded by the circle to the clipboard, select the *Copy Region* item from the
+*Edit* menu or press *Ctrl+R*.
+
+The mouse or keyboard can be used to position the crosshairs. Fine adjustment can be made with the
+up/down buttons adjacent to the position text fields or pressing *Ctrl+1* and/or *Ctrl+3* and an arrow key.
+When using the mouse to drag a crosshair, the *Shift* key can be used to lock the motion to the horizontal
+or vertical direction. The entire rectangle can be moved by pressing the *Ctrl* key while dragging one of
+the crosshairs. Press *Ctrl+Shift+1* to position the Point 1 crosshair at the current location of the mouse
+pointer. Use *Ctrl+Shift+3* to position the center crosshair at the mouse pointer location.
+
+++++
+<img src="images/CircleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Circle tool icon">
+++++
+To select the Circle tool choose the *Circle* item on the *Tools* menu or click on the Circle tool icon on the
+<<topic_toolbar, toolbar>>.
 
 ==== Angle Tool [[topic_angle_tool]]
 
-to be written...
+++++
+<img src="images/Angle.gif" width="112" height="152" hspace="10" vspace="5" align="left" alt="Angle tool">
+++++
+The angle measurement tool provides an protractor for measuring arbitrary angles on the screen. The
+tool provides three <<topic_crosshair, crosshairs>> that can be positioned anywhere on the screen.
+One crosshair is located at the vertex of the angle and the other two crosshairs define the angle.
+The measured angle is on the same side as the angle bisector line. Both the data window attached to
+the crosshairs and Meazure's <<topic_tool_information_section, tool information section>> will
+display the angle measurement information. The <<topic_magnifier, magnifier window>> will show
+the area around the crosshair that is being moved as well as the color of the pixel at the center of
+the crosshair.
+
+image::images/AngleDisplay.png[Angle tool display, 236, 268]
+
+The tool information section displays the following measurements for the Angle tool:
+
+* *X1, Y1* - The position of the Point 1 crosshair
+* *X2, Y2* - The position of the Point 2 crosshair
+* *XV, YV* - The position of the angle vertex crosshair
+++++
+<img src="images/ArbitraryAngleMeasure.gif" width="97" height="111" hspace="10" vspace="5" align="right" alt="Angle measurement">
+++++
+* *A* - The angle formed by the lines from the vertex to Point 1 and Point 2. The angle is measured on the
+side of the tool that contains the angle bisector line. Using the default coordinate system, positive angles
+are measured clockwise from the Point 1 line to the Point 2 line
+
+The mouse or keyboard can be used to position the crosshairs. Fine adjustment can be made with the
+up/down buttons adjacent to the position text fields or by pressing *Ctrl+1*, *Ctrl+2* and/or *Ctrl+3*
+and an arrow key. When using the mouse to drag a crosshair, the *Shift* key can be used to lock the
+motion to the horizontal or vertical direction. The entire rectangle can be moved by pressing the
+*Ctrl* key while dragging one of the crosshairs. Press *Ctrl+Shift+1* to position the Point 1 crosshair
+at the current location of the mouse pointer. Similarly, use *Ctrl+Shift+2* to position the Point 2
+angle crosshair at the mouse pointer location. Press *Ctrl+Shift+3* to position the angle vertex crosshair
+at the mouse pointer location.
+
+++++
+<img src="images/AngleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Angle tool icon">
+++++
+To select the Angle tool choose the *Angle* item on the *Tools* menu or click on the Angle tool icon on the
+<<topic_toolbar, toolbar>>.
 
 ==== Window Tool [[topic_window_tool]]
 
-to be written...
+++++
+<img src="images/Window.png" width="250" height="348" hspace="10" vspace="5" align="left" alt="Window tool">
+++++
+The window measurement tool allows you to measure the size of any window on the screen including its child
+windows. In addition, the window contents can be <<topic_screen_capture, captured>> to the clipboard. The
+window being measured is identified by a red rectangular border. Both the data window attached to the window
+border and Meazure's <<topic_tool_information_section, tool information section> will display the window
+measurement information. Note that the position of the Window tool cannot be changed using the position text fields.
+
+image::images/WindowDisplay.png[Window tool display, 236, 267]
+
+The tool information section displays the following measurements for the Window tool:
+
+* *X1, Y1* - The position of the upper left corner of the window
+* *X2, Y2* - The position of the lower right corner of the window
+* *W, H* - The width and height of the window. `W = |X2 - X1| + 1`, `H = |Y2 - Y1| + 1`
+* *D* - The length of the window diagonal. `D = sqrt(W^2^ + H^2^)`
+++++
+<img src="images/AngleMeasure.gif" width="91" height="88" hspace="10" vspace="5" align="right" alt="Angle measurement">
+++++
+* *A* - The angle of the diagonal relative to the x-axis. Using the default coordinate system, positive angles
+are measured clockwise from the positive x-axis
+* *As* - The aspect ratio of the window. `As = W / H`
+* *Ar* - The area of the window. `Ar = W * H`
+
+Note that the calculation of W, H, D and Ar is always performed in pixel units and the result is converted to
+the currently selected display units.
+
+To capture the window contents to the clipboard, select the *Copy Region* item from the *Edit*
+menu or press *Ctrl+R*.
+
+++++
+<img src="images/WindowIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Window tool icon">
+++++
+To select the Window tool choose the *Window* item on the *Tools* menu or click on the Window tool icon on
+the <<topic_toolbar, toolbar>>.
 
 ==== Rulers [[topic_rulers]]
 
-to be written...
+++++
+<img src="images/Rulers.png" width="366" height="350" hspace="10" vspace="5" align="left" alt="Rulers">
+++++
+To assist in measuring items on the screen, a set of horizontal and vertical rulers can be displayed.
+By default, the rulers will be displayed on the top and left edges of each display screen. The
+position of the rulers can be changed by dragging them across the screen using the mouse. To aid in
+measurement, the rulers can be made partially transparent using the <<topic_ruler_prefs, ruler preferences>>.
+
+Rulers can be used in conjunction with any other measurement tool including the screen grid. The rulers
+provide indicators that show the position of the current measurement tool. For example, when the
+<<topic_cursor_tool, Cursor tool>> is selected, the ruler indicator will show the current position of the
+mouse cursor.
+++++
+<br clear="left"/>
+<img src="images/RulerIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Ruler icon">
+++++
+To select the rulers choose the *Rulers* item on the *Tools* menu or click on the rulers icon on the
+<<topic_toolbar, toolbar>>.
 
 ==== Screen Grid [[topic_grid]]
 
-to be written...
+++++
+<img src="images/Grid.png" width="200" height="340" hspace="10" vspace="5" align="left" alt="Screen grid">
+++++
+A rectangular grid can be overlaid on the screen to assist in measuring. The grid will not effect mouse cursor
+interaction with other windows. The <<topic_grid_spacing, size of the grid>> rectangles can be adjusted by
+selecting the *Screen Grid Spacing* item from the *Tools menu.
+++++
+<br clear="left"/>
+<img src="images/GridIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Grid icon">
+++++
+To select the screen grid choose the *Screen Grid* item on the *Tools* menu or click on the screen grid
+icon on the <<topic_toolbar, toolbar>>.
 
 ==== Measurement Units [[topic_measurement_units]]
 
-to be written...
+Meazure offers a variety of units in which to display linear and angular measurements
+each selected using the *Units* menu. The linear units are used to measure positions,
+lengths and resolutions.
+
+* *Pixels* - Picture elements are the fundamental unit of measure available from Meazure.
+* *Twips* - These units are typically used by programs such as Visual Basic when designing screen
+dialogs. One twip is equal to 1/1440 of an inch or 1/20 of a point.
+* *Points* - The point is most commonly used in typography to measure the height of characters in
+a font. One point is equal to 1/72 of an inch.
+* *Picas* - One pica is equal to 12 points. Therefore, one pica is equal to 1/6 of an inch.
+* *Inches* - Standard English unit of measure.
+* *Centimeters* - Standard metric unit of measure. There are 2.54 centimeters to one inch.
+* *Millimeters* - Standard metric unit of measure. There are 25.4 millimeters to one inch.
+
+Angles are measured using one of the following units.
+
+* *Degrees* - Measures between 0 and 360 degrees for a full circle.
+* *Radians* - Measures between 0 and 2 * pi radians for a full circle.
+
+All linear units except pixels require Meazure to convert from pixels to
+the desired units using the screen resolution (dots per inch). For the conversion
+to be correct, the screen resolution values must be correct. By default, Meazure
+uses the screen resolution values reported by the Windows operating system. These
+values are not accurate. You should determine the true screen resolution using the
+<<topic_resolution_calibration, Resolution Calibration dialog>>. When you first select
+units that requires the use of the screen resolution, a dialog will be displayed
+urging you to calibrate Meazure. To learn more about the screen resolution see the
+<<topic_resolution_calibration, Resolution Calibration>> online help.
+
+A custom set of linear measurement units can be defined using the
+<<topic_custom_units, Custom Units>> preferences. Once a set of custom units
+has been defined, it is displayed on and can be selected using the *Units* menu.
 
 === Profiles and Position Logging [[topic_logging]]
 
