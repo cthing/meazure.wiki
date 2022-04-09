@@ -987,19 +987,127 @@ has been defined, it is displayed on and can be selected using the *Units* menu.
 
 === Profiles and Position Logging [[topic_logging]]
 
-to be written...
-
 ==== Position Logging [[topic_position_logging]]
 
-to be written...
+===== Overview
+
+Position logging is a feature of the Meazure program that allows the recording of successive
+tool positions. For example, the <<topic_cursor_tool, Cursor tool>> or <<topic_point_tool, Point tool>>
+can be used to digitize positions along a path. The recorded positions can be played back,
+saved to a file and subsequently reloaded.
+    
+===== Recording Positions [[topic_position_record]]
+
+The position of the current measurement tool is saved either by selecting the
+*Record Position* item from the *Edit* menu, by pressing *Ctrl+P*, or by using
+the Add button on the <<topic_position_manage, position management dialog>>. A
+number of supporting items are recorded along with the current tool and its
+position. These items include a time stamp, the current screen size and resolution,
+the location of the coordinate system origin, and the current units. Recorded
+positions can be <<topic_position_manage, managed>> or <<topic_position_save, saved>>
+to a file.
+    
+===== Saving and Loading Positions [[topic_position_save]]
+
+++++
+<img src="images/PositionSave.png" width="350" height="253" hspace="10" vspace="5" align="left" alt="Position save dialog">
+++++
+Once one or more positions have been recorded they can be saved to a position log file.
+To save the recorded positions select either the *Save Positions* or *Save Positions As*
+item from the *File* menu. In addition, the positions can be saved using the appropriate
+buttons on the <<topic_position_manage, position management dialog>>. The file save dialog
+is the standard Windows save dialog with the addition of a text field for entering an
+optional description of the position log. The description, if provided, is saved in the log file.
+
+Positions are saved to an XML file with a _.mpl_ file extension. The format of the file
+is described by the Position Log file DTD located at https://www.cthing.com/dtd/PositionLog1.dtd.
+A copy of the DTD is installed with the Meazure program in the dtd folder (typically
+_C:\Program Files\C Thing Software\Meazure\dtd_).
+
+A position log file is loaded by selecting the *Load Positions* item from the *File* menu or
+by using the Load button on the <<topic_position_manage, position management dialog>>. Once a
+position log file has been loaded, the <<topic_position_manage, position management dialog>>
+is displayed to allow playback of the positions.
+
+A position log file differs from a <<topic_profiles, profile file>> in the following way. A
+profile file is designed to save a complete snapshot of the Meazure program. That is, all tool
+positions, appearance settings, calibrations, and all other preferences are saved in a profile file.
+In contrast, a position log file records the position of the current measurement tool at a point in
+time and includes only those supporting items necessary to replay the positions.
+    
+===== Deleting Positions
+
+Recorded positions can be deleted selectively using the <<topic_position_manage, position management>>
+dialog, or can be completely deleted using either the management dialog or the *Delete Positions*
+item on the *Edit* menu.
+    
+===== Managing Positions [[topic_position_manage]]
+
+++++
+<img src="images/PositionManager.png" width="281" height="208" hspace="10" vspace="5" align="left" alt="Position manager">
+++++
+The position management dialog provides a one stop shop for recording, editing, saving, loading
+and playing back measurement tool positions. The position management dialog is non-modal and can
+be accessed from the *Manage Positions* item on the *Edit* menu. In addition, the dialog is
+displayed whenever a position log file is loaded.
+
+At the top of the position management dialog is the position playback slider. Once positions have
+been recorded or loaded, the slider can be used to step through each position. The information
+about each position is displayed immediately below the playback slider. This information includes
+the time stamp and description associated with the position.
+
+At the bottom of the dialog is a set of buttons that provide complete control over managing
+measurement tool positions.
+
+* *Add* - <<topic_position_save, Records>> the current measurement tool position.
+* *Replace* - Replaces the position selected by the playback slider with the current measurement tool position.
+* *Delete* - Deletes the position selected by the playback slider.
+* *Delete All* - Deletes all recorded positions.
+* *Load* - <<topic_position_save, Loads>> a position log file thereby replacing the currently recorded positions, if any.
+* *Save* - <<topic_positoin_save, Saves>> the currently recorded positions to a position log file.
+* *Save As* - <<topic_position_save, Saves>> the currently recorded positions to a position log file.
+* *Close* - Dismisses the dialog.
 
 ==== Profiles [[topic_profiles]]
 
-to be written...
+Meazure allows you to save the configuration of all measurement tools to a disk file called a
+profile. The following information is saved in a profile:
+
+* The currently selected measurement tool.
+* The positions of the <<topic_point_tool, Point>>, <<topic_line_tool, Line>>, <<topic_rectangle_tool, Rectangle>>,
+<<topic_circle_tool, Circle>>, and <<topic_angle_tool, Angle>> measurement tools.
+* The current measurement units.
+* The position of the coordinate system origin and whether the direction of the y-axis is inverted.
+* The positions of the rulers and whether they are displayed.
+* The screen grid spacing and whether the grid is displayed.
+
+To save a profile, select the *Save Profile* item on the *File* menu or use the *Ctrl+S* shortcut.
+To load a profile, select the *Load Profile* item on the *File* menu or use the *Ctrl+O* shortcut.
+A profile can be automatically loaded at startup by specifying the file pathname on the
+<<topic_advanced_prefs, Advanced Preferences>> panel.
+
+Profile files can be saved anywhere on disk. The files are identified by the _.mea_ extension.
+Double clicking on a profile file will run the Meazure program and load the specified profile.
+Similarly, dragging a profile file and dropping it on the Meazure program icon will run the program
+and load the profile.
+
+A number of <<topic_sample_profiles, sample profiles>> are provided with Meazure.
+
+A profile file differs from a <<topic_position_logging, position log file>> in the following way.
+A profile file is designed to save a complete snapshot of the Meazure program. That is, all tool
+positions, appearance settings, calibrations, and all other preferences are saved in a profile file.
+In contrast, a position log file records the position of the current measurement tool at a point in
+time and includes only those supporting items necessary to replay the positions.
 
 ==== Sample Profiles [[topic_sample_profiles]]
 
-to be written...
+Meazure provides a number of sample profiles. Each profile selects the <<topic_rectangle_tool, Rectangle>>
+measurement tool in pixel units and sets it to correspond to a standard screen size (e.g. 1280 x 1024, NTSC).
+One use of the sample profiles is to check that a page layout will fit a particular screen size.
+
+The sample profiles are located in the Profiles folder where Meazure has been installed
+(typically _C:\Program Files\C Thing Software\Meazure\Profiles_). This is the default folder for saving and
+loading profiles.
 
 === Program Layout [[topic_layout]]
 
