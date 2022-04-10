@@ -1214,175 +1214,44 @@ image::images/Menubar.gif[Menu bar, 199, 20]
 |Radians         |Selects display of angular measurements in <<topic_measurement_units, radians>>
 |==============================
 
-    <div class="SubSection">View Menu</div>
-    <div class="Para">
-        <table>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="CollapseExpand">Collapse/Expand</a></div></td>
-                <td><div class="ShortCut">Ctrl+H</div></td>
-                <td>
-                    <div class="MenuDesc">
-                        Hides all sections to provide a minimal visual footprint. If hidden, restores
-                        the original section layout.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap>
-                    <div class="MenuItem"><a name="Toolbar">Toolbar</a></div>
-                    <div class="MenuItem"><a name="ToolInfo">Tool Info</a></div>
-                    <div class="MenuItem"><a name="ScreenInfo">Screen Info</a></div>
-                    <div class="MenuItem"><a name="Magnifier">Magnifier</a></div>
-                    <div class="MenuItem"><a name="StatusBar">Status Bar</a></div>
-                </td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Hides or displays the specified <a href="Layout.htm">program section</a>.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="MagnifierGrid">Magnifier Grid</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Toggles the display of the grid on the <a href="Magnifier.htm">magnifier</a> window. Note that
-                        the magnifier grid is only shown at 4X magnification and above.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="ZoomIn">Zoom In</a></div></td>
-                <td><div class="ShortCut">Ctrl+ +</div></td>
-                <td>
-                    <div class="MenuDesc">
-                        Increases the magnifier zoom.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="ZoomOut">Zoom Out</a></div></td>
-                <td><div class="ShortCut">Ctrl+ &minus;</div></td>
-                <td>
-                    <div class="MenuDesc">
-                        Decreases the magnifier zoom.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="FreezeMagnifier">Freeze Magnifier</a></div></td>
-                <td><div class="ShortCut">Ctrl+M</div></td>
-                <td>
-                    <div class="MenuDesc">
-                        Freezes the magnifier window so that its contents do not change.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="ColorFormat">Color Format</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Selects the display format for the pixel color value.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a href="InvertY.htm" name="InvertY">Invert Y</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Moves the origin and inverts the direction of the y-axis
-                        so that the positive y direction is up from the lower
-                        left of the screen.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a href="MoveOrigin.htm" name="SetOrigin">Set Origin</a></div></td>
-                <td><div class="ShortCut">Ctrl+A</div></td>
-                <td>
-                    <div class="MenuDesc">
-                        Sets the origin of the measurement coordinate system to the position
-                        of the current measurement tool.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="ResetOrigin">Reset Origin</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Resets the origin of the measurement coordinate system to its
-                        default location (top left corner of the screen).
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a href="AlwaysVisible.htm" name="AlwaysVisible">Always Visible</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Ensures that the Meazure program window and its tools cannot
-                        be obscured by other windows.
-                    </div>
-                </td>
-            </tr>
-        </table>
-    </div>
+.View Menu
+|==============================
+|Collapse/Expand|Ctrl+H|Hides all sections to provide a minimal visual footprint. If hidden, restores the original section layout.
+|Toolbar
++
+Tool Info
++
+Screen Info
++
+Magnifier
++
+Status Bar       |         |Hides or displays the specified <<topic_program_layout, program section>>.
+|Magnifier Grid  |         |Toggles the display of the grid on the <<topic_magnifier, magnifier>> window. Note that
+                            the magnifier grid is only shown at 4X magnification and above.
+|Zoom In         |*Ctrl+ +*|Increases the magnifier zoom.
+|Zoom Out        |*Ctrl+ -*|Decreases the magnifier zoom.
+|Freeze Magnifier|*Ctrl+M* |Freezes the magnifier window so that its contents do not change.
+|Color Format    |         |Selects the display format for the pixel color value.
+|Invert Y        |         |Moves the origin and inverts the direction of the y-axis
+                            so that the positive y direction is up from the lower
+                            left of the screen.
+|Set Origin      |*Ctrl+A* |Sets the origin of the measurement coordinate system to the position
+                            of the current measurement tool.
+|Reset Origin    |         |Resets the origin of the measurement coordinate system to its
+                            default location (top left corner of the screen).
+|Always Visible  |         |Ensures that the Meazure program window and its tools cannot
+                            be obscured by other windows.
+|==============================
 
-    <div class="SubSection">Help Menu</div>
-    <div class="Para">
-        <table>
-            <tr>
-                <td nowrap><div class="MenuItem"><a href="OnlineHelp.htm" name="Contents">Contents</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Displays the online help table of contents.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a href="OnlineHelp.htm" name="WhatsThis">What&rsquo;s This?</a></div></td>
-                <td><div class="ShortCut">Shift+F1</div></td>
-                <td>
-                    <div class="MenuDesc">
-                        Displays a context help cursor that allows you to obtain help on any area of the program
-                        by clicking on that area.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="MeazureReleases">Meazure Releases</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Opens a web browser to the site where the latest version of Meazure can be downloaded.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a name="ReportIssue">Report an Issue</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Opens a web browser to report bugs or request new features.
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td nowrap><div class="MenuItem"><a href="OnlineHelp.htm" name="AboutMeazure">About Meazure</a></div></td>
-                <td></td>
-                <td>
-                    <div class="MenuDesc">
-                        Displays a dialog with important information about Meazure.
-                    </div>
-                </td>
-            </tr>
-        </table>
-    </div>
+.Help Menu
+|==============================
+|Contents        |          |Displays the online help table of contents.
+|What's This?    |*Shift+F1*|Displays a context help cursor that allows you to obtain help on any area of the program
+                             by clicking on that area.
+|Meazure Releases|          |Opens a web browser to the site where the latest version of Meazure can be downloaded.
+|Report an Issue |          |Opens a web browser to report bugs or request new features.
+|About Meazure   |          |Displays a dialog with important information about Meazure.
+|==============================
 
 ==== Toolbar [[topic_toolbar]]
 
