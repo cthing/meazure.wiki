@@ -1111,15 +1111,278 @@ loading profiles.
 
 === Program Layout [[topic_layout]]
 
-to be written...
-
 ==== Meazure Program Layout [[topic_program_layout]]
 
-to be written...
+The Meazure program window is divided into six sections: menu bar, toolbar, tool information, screen
+information, magnifier, and status bar.
+
+++++
+<map name="SectionMap">
+    <area alt="Menu" shape="rect" coords="0,24,411,48" href="#topic_menus" />
+    <area alt="Toolbar" shape="rect" coords="0,49,411,73" href="#topic_toolbar" />
+    <area alt="Tool information" shape="rect" coords="0,74,411,239" href="#topic_tool_information_section" />
+    <area alt="Screen information" shape="rect" coords="0,240,411,304" href="#topic_screen_information_section" />
+    <area alt="Magnifier" shape="rect" coords="0,305,411,551" href="#topic_manifier" />
+    <area alt="Status bar" shape="rect" coords="0,552,411,571" href="#topic_status_bar" />
+</map>
+<img src="images/Sections.png" width="411" height="572" vspace="10" alt="Program layout" usemap="#SectionMap">
+++++
+
+<<topic_menus, Menu Bar>> - All program functionality is accessible through the menu bar.
+
+<<topic_toolbar, Toolbar>> - The toolbar provides quick selection of measurement tools.
+
+<<topic_tool_information_section, Tool Information>> - Measurement information for the currently selected tool
+is displayed in this section.
+
+<<topic_screen_information_section, Screen Information>> - The screen size and resolution are displayed in this
+section.
+
+<<topic_manifier, Magnifier>> - This section provides a magnified view of the area around the current measurement
+tool. In addition, this section provides the color of the pixel at the point of measurement.
+
+<<topic_status_bar, Status Bar>> - Program runtime information is displayed in this section.
+
+Meazure allows you to <<topic_customize_layout, customize its layout>>. Any of the above sections can be hidden
+with the exception of the menu bar.
 
 ==== Menus [[topic_menus]]
 
-to be written...
+image::images/Menubar.gif[Menu bar, 199, 20]
+
+.File Menu
+|==============================
+|Load Positions...   |*Ctrl+O*|Loads the <<topic_position_logging, position log file>> specified by the file selection dialog.
+|Save Positions      |*Ctrl+S*|Save the current recorded positions to the <<topic_position_logging, position log file>>.
+|Save Positions As...|        |Save the current recorded positions to the <<topic_position_logging, position log file>> specified by the file selection dialog.
+|Load Profile...     |        |Loads the <<topic_profiles, profile>> specified by the file selection dialog.
+|Save Profile...     |        |Saves the current tool configuration to the <<topic_profiles, profile>> specified by the file selection dialog.
+|Exit                |        |Terminates the program.
+|==============================
+
+.Edit Menu
+|==============================
+|Cut             |*Ctrl+X*|Cuts the selected text field contents to the clipboard.
+|Copy            |*Ctrl+C*|Copies the selected text field contents to the clipboard.
+|Copy Region     |*Ctrl+R*|If the <<topic_rectangle_tool, Rectangle>>, <<topic_circle_tool, Circle>>, or <<topic_window_tool, Window>> tool
+                           is selected, this menu item copies to the clipboard the contents of the screen bounded by the tool.
+|Paste           |*Ctrl+V*|Pastes the contents of the clipboard into the text field that has the focus.
+|Delete          |        |Deletes the selected text field contents.
+|Record Position |*Ctrl+P*|<<topic_position_logging, Records the position>> of the current measurement tool.
+|Manage Positions|        |Displays the <<topic_position_logging, position management dialog>>.
+|Delete Positions|        |Deletes all recorded positions.
+|Preferences...  |        |Displays the <a href="Preferences.htm">preferences dialog</a>.
+|==============================
+
+.Tools Menu
+|==============================
+|<<topic_cursor_tool, Cursor>>
+ +
+ <<topic_point_tool, Point>>
+ +
+ <<topic_line_tool, Line>>
+ +
+ <<topic_rectangle_tool, Rectangle>>
+ +
+ <<topic_circle_tool, Circle>>
+ +
+ <<topic_angle_tool, Angle>>
+ +
+ <<topic_window_tool, Window>>| |Selects a measurement tool. Only one of these measurement tools can be selected at a time.
+|Rulers| |Displays the <<topic_rulers, rulers>> on the screen. Rulers can be displayed in conjunction with any of the other
+          measurement tools.
+|Screen Grid| |Overlays a <<topic_grid, rectangular grid>> on the screen. The grid can be used in conjunction with any of
+               the other measurement tools.
+|Screen Grid Spacing...| |Displays a dialog that allows you to <<topic_grid_spacing, adjust the spacing>> of the screen grid.
+|Hide Crosshairs|*Ctrl+B*|Toggles the display of the current measurement tool's crosshairs.
+|Find Crosshairs|*Ctrl+F*|As an aid in finding lost tool <<topic_crosshair, crosshairs>>, selecting this menu item will cause
+                        the crosshairs to flash.
+|==============================
+
+.Units Menu
+|==============================
+|Pixels          |Selects display of linear measurements in <<topic_measurement_units, pixels>>
+|Twips           |Selects display of linear measurements in <<topic_measurement_units, twips>>
+|Points          |Selects display of linear measurements in <<topic_measurement_units, points>>
+|Picas           |Selects display of linear measurements in <<topic_measurement_units, picas>>
+|Inches          |Selects display of linear measurements in <<topic_measurement_units, inches>>
+|Centimeters     |Selects display of linear measurements in <<topic_measurement_units, centimeters>>
+|Millimeters     |Selects display of linear measurements in <<topic_measurement_units, millimeters>>
+|[custom]        |Selects display of linear measurements in user defined units
+|Define Custom...|Allows user to define custom linear measurement units
+|Degrees         |Selects display of angular measurements in <<topic_measurement_units, degrees>>
+|Radians         |Selects display of angular measurements in <<topic_measurement_units, radians>>
+|==============================
+
+    <div class="SubSection">View Menu</div>
+    <div class="Para">
+        <table>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="CollapseExpand">Collapse/Expand</a></div></td>
+                <td><div class="ShortCut">Ctrl+H</div></td>
+                <td>
+                    <div class="MenuDesc">
+                        Hides all sections to provide a minimal visual footprint. If hidden, restores
+                        the original section layout.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap>
+                    <div class="MenuItem"><a name="Toolbar">Toolbar</a></div>
+                    <div class="MenuItem"><a name="ToolInfo">Tool Info</a></div>
+                    <div class="MenuItem"><a name="ScreenInfo">Screen Info</a></div>
+                    <div class="MenuItem"><a name="Magnifier">Magnifier</a></div>
+                    <div class="MenuItem"><a name="StatusBar">Status Bar</a></div>
+                </td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Hides or displays the specified <a href="Layout.htm">program section</a>.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="MagnifierGrid">Magnifier Grid</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Toggles the display of the grid on the <a href="Magnifier.htm">magnifier</a> window. Note that
+                        the magnifier grid is only shown at 4X magnification and above.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="ZoomIn">Zoom In</a></div></td>
+                <td><div class="ShortCut">Ctrl+ +</div></td>
+                <td>
+                    <div class="MenuDesc">
+                        Increases the magnifier zoom.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="ZoomOut">Zoom Out</a></div></td>
+                <td><div class="ShortCut">Ctrl+ &minus;</div></td>
+                <td>
+                    <div class="MenuDesc">
+                        Decreases the magnifier zoom.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="FreezeMagnifier">Freeze Magnifier</a></div></td>
+                <td><div class="ShortCut">Ctrl+M</div></td>
+                <td>
+                    <div class="MenuDesc">
+                        Freezes the magnifier window so that its contents do not change.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="ColorFormat">Color Format</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Selects the display format for the pixel color value.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a href="InvertY.htm" name="InvertY">Invert Y</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Moves the origin and inverts the direction of the y-axis
+                        so that the positive y direction is up from the lower
+                        left of the screen.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a href="MoveOrigin.htm" name="SetOrigin">Set Origin</a></div></td>
+                <td><div class="ShortCut">Ctrl+A</div></td>
+                <td>
+                    <div class="MenuDesc">
+                        Sets the origin of the measurement coordinate system to the position
+                        of the current measurement tool.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="ResetOrigin">Reset Origin</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Resets the origin of the measurement coordinate system to its
+                        default location (top left corner of the screen).
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a href="AlwaysVisible.htm" name="AlwaysVisible">Always Visible</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Ensures that the Meazure program window and its tools cannot
+                        be obscured by other windows.
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="SubSection">Help Menu</div>
+    <div class="Para">
+        <table>
+            <tr>
+                <td nowrap><div class="MenuItem"><a href="OnlineHelp.htm" name="Contents">Contents</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Displays the online help table of contents.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a href="OnlineHelp.htm" name="WhatsThis">What&rsquo;s This?</a></div></td>
+                <td><div class="ShortCut">Shift+F1</div></td>
+                <td>
+                    <div class="MenuDesc">
+                        Displays a context help cursor that allows you to obtain help on any area of the program
+                        by clicking on that area.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="MeazureReleases">Meazure Releases</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Opens a web browser to the site where the latest version of Meazure can be downloaded.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a name="ReportIssue">Report an Issue</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Opens a web browser to report bugs or request new features.
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap><div class="MenuItem"><a href="OnlineHelp.htm" name="AboutMeazure">About Meazure</a></div></td>
+                <td></td>
+                <td>
+                    <div class="MenuDesc">
+                        Displays a dialog with important information about Meazure.
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
 
 ==== Toolbar [[topic_toolbar]]
 
