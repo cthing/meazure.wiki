@@ -1228,8 +1228,8 @@ Magnifier
 Status Bar       |         |Hides or displays the specified <<topic_program_layout, program section>>.
 |Magnifier Grid  |         |Toggles the display of the grid on the <<topic_magnifier, magnifier>> window. Note that
                             the magnifier grid is only shown at 4X magnification and above.
-|Zoom In         |*Ctrl+ +*|Increases the magnifier zoom.
-|Zoom Out        |*Ctrl+ -*|Decreases the magnifier zoom.
+|Zoom In         |*Ctrl++*|Increases the magnifier zoom.
+|Zoom Out        |*Ctrl+-*|Decreases the magnifier zoom.
 |Freeze Magnifier|*Ctrl+M* |Freezes the magnifier window so that its contents do not change.
 |Color Format    |         |Selects the display format for the pixel color value.
 |Invert Y        |         |Moves the origin and inverts the direction of the y-axis
@@ -1255,27 +1255,214 @@ Status Bar       |         |Hides or displays the specified <<topic_program_layo
 
 ==== Toolbar [[topic_toolbar]]
 
-to be written...
+image::images/Toolbar.png[Toolbar, 236, 48]
+
+The Meazure toolbar offers a quick way to select a measurement tool.
+
+++++
+<img src="images/CursorIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Cursor tool">
+++++
+<<topic_cursor_tool, Cursor Tool>> - Tracks the position of the mouse cursor.
+
+++++
+<img src="images/PointIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Point tool">
+++++
+<<topic_point_tool, Point Tool>> - Provides a <<topic_crosshair, crosshair>> that can be positioned anywhere on the screen.
+
+++++
+<img src="images/LineIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Line tool">
+++++
+<<topic_line_tool, Line Tool>> - Provides two <<topic_crosshair, crosshairs>> connected by a straight line.
+
+++++
+<img src="images/RectIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rectangle tool">
+++++
+<<topic_rectangle_tool, Rectangle Tool>> - Provides two <<topic_crosshair, crosshairs>> connected by a
+rectangle. Use this tool to measure and <<topic_screen_capture, capture>> arbitrary portions of the screen.
+
+++++
+<img src="images/CircleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Circle tool">
+++++
+<<topic_circle_tool, Circle Tool>> - Provides two <<topic_crosshair, crosshairs>>, one at the center
+of a circle and the other on the circumference of the circle. Use this tool to measure radial distances on online
+maps. Arbitrary square portions of the screen can be <<topic_screen_capture, captured>> using this tool.
+
+++++
+<img src="images/AngleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Angle tool">
+++++
+<<topic_angle_tool, Angle Tool>> - Provides three <<topic_crosshair, crosshairs>> connected by
+two lines to form a protractor for measuring arbitrary angles on the screen.
+
+++++
+<img src="images/WindowIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Window tool">
+++++
+<<topic_window_tool, Window Tool>> - Measures the window under the mouse cursor. Use this tool to measure and
+<<topic_screen_capture, capture>> windows and their child windows. 
+
+Only one of the above measurement tools can be selected at a time. The following tools can be used in conjunction with the above tools.
+
+++++
+<img src="images/RulerIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rulers">
+++++
+<<topic_rulers, Rulers>> - Places a horizontal and vertical ruler on the edge of the screen.
+
+++++
+<img src="images/GridIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Screen grid">
+++++
+<<topic_grid, Screen Grid>> - Overlays a rectangular grid on the screen.
+
+All toolbar items on the toolbar can also be selected using the *Tools* menu.
 
 ==== Tool Information Section [[topic_tool_information_section]]
 
-to be written...
+++++
+<img src="images/ToolInfoSection.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Tool information section">
+++++
+Measurement information for the currently selected tool is displayed in the Tool Information section. The name of
+the current measurement tool is displayed at the top of the section. Depending on the tool selected, various text fields
+in this section will be enabled for input and display. The exact meaning of each text field is dependent on the selected
+measurement tool.
+
+The position text fields (i.e. X1/Y1, X2/Y2, XV/YV) provide a pair of up/down buttons that allow fine adjustment of the tool position.
+
+*X1, Y1* - Position 1
+
+*X2, Y2* - Position 2
+
+*XV, YV* - Angle vertex position or circle center position
+
+*W, H* - Width and height
+
+*D* - Distance or radius
+
+*A* - Angle
+
+*As* - Aspect ratio
+
+*Ar* - Area
+
+Note that the calculation of W, H, D and Ar is always performed in pixel units and the result is converted to
+the currently selected display units.
+++++
+<br clear="left">
+++++
 
 ==== Screen Information Section [[topic_screen_information_section]]
 
-to be written...
+++++
+<img src="images/ScreenInfoSection.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Screen information section">
+++++
+The size and resolution of the screen is displayed in the Screen Information section. In a multiple screen
+environment, the information displayed is for the screen containing the measurement tool crosshair or
+appropriate measurement mechanism. The screen to which the displayed information pertains is identified in
+the section's frame.
+
+*W, H* - Width and height of the screen
+
+*Rx, Ry* - Horizontal and vertical resolution of the screen
+
+By default the screen resolution shown is that reported by the operating system.
+In addition to displaying the screen resolution, Meazure uses the values to
+convert measurements from pixels to other units. The operating system values for
+screen resolution are inaccurate and should overridden using the
+<<topic_resolution_calibration, Calibration>> tab on the Preferences dialog.
+
+image::images/ScreenInfoCal.png[Screen information, 236, 109]
+
+Note that when the operating system resolution is used for any screen, a warning button appears in
+the upper right corner of the section. Pressing this button displays the resolution calibration panel.
+++++
+<br clear="left">
+++++
 
 ==== Magnifier [[topic_magnifier]]
 
-to be written...
+++++
+<img src="images/Magnifier.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Magnifier">
+++++
+The magnifier provides a view of the area around a measurement tool. In addition, the color of the pixel
+at the center of the view is shown. There are three parts to the magnifier: the magnifier window, the color
+display, and the zoom and freeze controls.
+
+===== Magnifier Window
+
+The magnifier window displays the area around the current measurement tool (e.g. cursor, crosshair) magnified
+by the current zoom factor. When the <<topic_cursor_tool, Cursor tool>> or <<topic_window_tool, Window tool>>
+is selected, the center of the magnifier is outlined by a red square that corresponds to the hotspot of the
+cursor. When a tool is selected that uses a <<topic_crosshair, crosshair>>, the red outline at the center
+of the magnifier corresponds to the center of the crosshair that is being positioned.
+
+A grid is overlaid on the magnifier window when the zoom factor is 4X or greater. To turn off this grid select
+the *Magnifier Grid* item on the *View* menu.
+
+===== Color Display
+
+The color of the pixel at the center of the magnifier window is shown below the magnifier window. The color
+is shown in the swatch at the right of the section and the color value is displayed on the left. The color
+value is reported in one of the following formats depending on the selection made on the *Color Format*
+submenu on the *View* menu.
+++++
+<br clear="left">
+++++
+
+* *RGB* - The color is displayed as separate red, green, and blue components each as a value between 0 and 255 inclusive.
+* *#RRGGBB* - The color is displayed as a single six digit hexadecimal number where the first two digits are the red
+component, the next two digits are the green component and the last two digits are the blue component. The value of each
+component is between 0 and 0xFF inclusive.
+* *CMY* - The color is displayed as separate cyan, magenta, and yellow components each as a value between 0 and 255 inclusive.
+* *CMYK* - The color is displayed as separate cyan, magenta, yellow, and black components.
+* *HSL* - The color is displayed as hue, saturation, and lightness values.
+* *YCbCr* - The color is displayed as a luminance (Y) and two chrominance values (Cb and Cr).
+* *YIQ* - The color is displayed as a luminance (Y) and two chrominance values (Inphase, Quadrature). This format corresponds
+to that used in television broadcasting.
+ 
+===== Zoom and Freeze
+
+At the bottom of the magnifier is the zoom slider. This control sets the magnification factor between 1X and 32X.
+The zoom can also be controlled using the *Zoom In* and *Zoom Out* menu items on the *View* menu or the *Ctrl++*
+and *Ctrl+-* keyboard combinations. At 6X and above, a grid is overlaid on the magnifier window. To turn off this
+grid select the *Magnifier Grid* item on the *View* menu.
+
+Next to the pixel color swatch is magnifier window freeze button. This button acts like the pause button on a VCR.
+Depressing the button will freeze the current view in the magnifier window. Pressing the button again will
+cause the magnifier window to go live.
 
 ==== Status Bar [[topic_status_bar]]
 
-to be written...
+image::images/StatusBar.png[Status bar, 236, 57]
+
+The status bar displays helpful context dependent messages. For example, when the <<topic_line_tool, Line tool>>
+is selected, the status bar indicates that the *Ctrl* key can be used to move the entire line, and that *Shift*
+locks the horizontal or vertical positions.
 
 === Screen Capture [[topic_screen_capture]]
 
-to be written...
+The <<topic_rectangle_tool, Rectangle tool>>, <<topic_circle_tool, Circle tool>>, and the <<topic_window_tool, Window tool>>
+provide the ability to capture the contents of the screen. Each tool copies the image they capture to the clipboard. Once
+copied to the clipboard, the image can be pasted into any application that accepts image data such as the Windows Paint tool,
+Gimp or Adobe Photoshop(R).
+
+++++
+<img src="images/RectIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rectangle tool">
+++++
+The <<topic_rectangle_tool, Rectangle tool>> allows you to capture arbitrary portions of the screen to the clipboard.
+Note that the area captured is equal to the full width and height of the rectangle. Therefore, position the rectangle
+within the edge of the area to be captured.
+
+++++
+<img src="images/CircleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Circle tool">
+++++
+The <<topic_circle_tool, Circle tool>> allows you to capture arbitrary portions of the screen to the clipboard. Note
+that the area captured is equal to the width and height of the square bounding the circle.
+
+++++
+<img src="images/WindowIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Window tool">
+++++
+The <<topic_window_tool, Window Tool>> allows you to capture the contents of top level program windows and their
+child windows.
+
+To perform a capture, select the Rectangle, Circle or Window tool, then select the *Copy Region* item on the
+*Edit* menu or press *Ctrl+R*.
 
 == Tasks [[tasks]]
 
