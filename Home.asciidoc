@@ -1117,15 +1117,7 @@ The Meazure program window is divided into six sections: menu bar, toolbar, tool
 information, magnifier, and status bar.
 
 ++++
-<map name="SectionMap">
-    <area alt="Menu" shape="rect" coords="0,24,411,48" href="#topic_menus" />
-    <area alt="Toolbar" shape="rect" coords="0,49,411,73" href="#topic_toolbar" />
-    <area alt="Tool information" shape="rect" coords="0,74,411,239" href="#topic_tool_information_section" />
-    <area alt="Screen information" shape="rect" coords="0,240,411,304" href="#topic_screen_information_section" />
-    <area alt="Magnifier" shape="rect" coords="0,305,411,551" href="#topic_magnifier" />
-    <area alt="Status bar" shape="rect" coords="0,552,411,571" href="#topic_status_bar" />
-</map>
-<img src="images/Sections.png" width="411" height="572" vspace="10" alt="Program layout" usemap="#SectionMap">
+<img src="images/Sections.png" width="411" height="572" vspace="10" alt="Program layout">
 ++++
 
 <<topic_menus, Menu Bar>> - All program functionality is accessible through the menu bar.
