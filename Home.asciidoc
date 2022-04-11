@@ -47,10 +47,10 @@ There are a number of ways to launch the Meazure program.
 *Meazure Icon* - Double clicking the Meazure desktop icon will launch the program.
 
 *Profile File* - Double clicking a profile file (a file with an _.mea_ suffix) will launch the Meazure program.
-Similarly, dragging a profile file and dropping it on the Meazure program icon will run the program and load the profile. 
+Similarly, dragging a profile file and dropping it on the Meazure program icon will run the program and load the profile.
 
 *Position Log File* - Double clicking a position log file (a file with an _.mpl_ suffix) will launch the Meazure program.
-Similarly, dragging a position log file and dropping it on the Meazure program icon will run the program and load the positions. 
+Similarly, dragging a position log file and dropping it on the Meazure program icon will run the program and load the positions.
 
 *Command Line* - Meazure can be launched from the command prompt. The command line syntax is:
 -----------------
@@ -82,7 +82,7 @@ item on the *Help* menu. You can also make a financial contribution from the Abo
 ==== Multiple Display Screens [[topic_multiple_displays]]
 
 image::images/MultipleScreens.gif[Multiple screens, 339, 158]
-    
+
 ===== Overview
 
 The Meazure program supports systems with multiple display screens. The Windows operating system
@@ -93,19 +93,19 @@ screen rectangle as the bounding rectangle that contains all screens. The above 
 system with two display screens arranged side by side. The screen on the right side is 1280 by 1024
 pixels and is designated the primary screen. The screen on the left is 1024 by 768 pixels. Notice
 that the x-axis coordinates are negative for the left display.
-    
+
 ===== Measuring with Multiple Screens
 
 The Meazure program seamlessly measures across multiple screens. Depending on the relative
-orientation of the screens, the position coordinates may be negative. 
-    
+orientation of the screens, the position coordinates may be negative.
+
 ===== Screen Information
 
 The Meazure program always displays the <<topic_screen_information_section, size and resolution information>>
 for the screen containing the point being measured (e.g. the screen containing a crosshair that is
 being dragged). As the measuring point is moved between screens, the screen information is updated
 to reflect the current screen.
-    
+
 ===== Screen Resolution Calibration
 
 In a multiple display screen environment, each screen has its own resolution. The Meazure program
@@ -186,7 +186,7 @@ image::images/AppNoToolInfo.png[Tool info hidden, 237, 435]
 
 image::images/AppNoScreenInfo.png[Screen info hidden, 236, 542]
 
-*Magnifier* - toggles the display of the <<topic_manifier, magnifier window>>.
+*Magnifier* - toggles the display of the <<topic_magnifier, magnifier window>>.
 
 image::images/AppNoMag.png[Magnifier hidden, 236, 348]
 
@@ -384,7 +384,7 @@ program stores these parameters so that the custom units are remembered between 
 program.
 
 To access the custom units preferences panel, select the *Define Custom* item from the
-*Units* menu. THe panel can also be accessed by selecting the *Preferences* item on the
+*Units* menu. The panel can also be accessed by selecting the *Preferences* item on the
 *Edit* menu then select the *Custom Units* tab on the Preferences dialog.
 
 ===== Naming
@@ -451,7 +451,7 @@ image::images/AdvancedPref.png[Advanced preferences, 346, 307]
 
 To access the advanced preferences panel select the *Preferences* item on the *Edit* menu then select
 the *Advanced* tab on the Preferences dialog.
-    
+
 ===== Startup Profile
 
 When the Meazure program terminates, it saves its preference settings and the configuration of all tools.
@@ -459,8 +459,8 @@ Upon startup, Meazure reads these preferences and configurations so that the pro
 as it was left. Meazure allows the configuration of the tools to be saved to a file called a
 <<topic_profiles, profile>>. You can load a profile anytime while running Meazure. You can also specify a
 profile to be loaded automatically when Meazure starts up. The Advanced preferences panel provides a text
-field for you to enter the pathname of a startup profile. 
-    
+field for you to enter the pathname of a startup profile.
+
 ===== Master Reset
 
 The Meazure program is highly configurable and it is possible to get to a point where it may be
@@ -505,9 +505,9 @@ section provides an overview of the tools and links to the pages providing detai
 on each tool.
 
 ++++
-<img src="images/CursorIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left"alt="Cursor tool">
+<img src="images/CursorIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Cursor tool">
 ++++
-<<topic_cursor_tools, Cursor Tool>> - Tracks the position of the mouse cursor.
+<<topic_cursor_tool, Cursor Tool>> - Tracks the position of the mouse cursor.
 
 ++++
 <img src="images/PointIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Point tool">
@@ -543,7 +543,7 @@ for measuring arbitrary angles on the screen.
 <img src="images/WindowIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Window tool">
 ++++
 <<topic_window_tool, Window Tool>> - Measures the window under the  mouse cursor. Use this tool to measure
-and <<topic_screen_capture, capture>> windows and their child windows. 
+and <<topic_screen_capture, capture>> windows and their child windows.
 
 Only one of the above measurement tools can be selected at a time. The following tools can be used in
 conjunction with the above tools.
@@ -640,12 +640,12 @@ numbers. For example, pressing *Ctrl+1+2* and the Up arrow moves the Point 1 and
 For example, if the Line tool is selected, pressing *Ctrl+Shift+2* moves the line's second position crosshair
 to the current mouse location. If the Angle tool is selected, pressing *Ctrl+Shift+3* moves the vertex of the
 angle to the current mouse location.
-    
+
 ===== Hiding the Crosshair
 
 The display of the crosshair can be toggled either by selecting the *Hide Crosshairs* item on the *Tools*
 menu or by pressing *Ctrl+B*.
-    
+
 ===== Changing the Crosshair Characteristics
 
 The colors, opacity and other characteristics of the crosshair and data window can be changed
@@ -995,7 +995,7 @@ Position logging is a feature of the Meazure program that allows the recording o
 tool positions. For example, the <<topic_cursor_tool, Cursor tool>> or <<topic_point_tool, Point tool>>
 can be used to digitize positions along a path. The recorded positions can be played back,
 saved to a file and subsequently reloaded.
-    
+
 ===== Recording Positions [[topic_position_record]]
 
 The position of the current measurement tool is saved either by selecting the
@@ -1006,7 +1006,7 @@ position. These items include a time stamp, the current screen size and resoluti
 the location of the coordinate system origin, and the current units. Recorded
 positions can be <<topic_position_manage, managed>> or <<topic_position_save, saved>>
 to a file.
-    
+
 ===== Saving and Loading Positions [[topic_position_save]]
 
 ++++
@@ -1034,13 +1034,13 @@ profile file is designed to save a complete snapshot of the Meazure program. Tha
 positions, appearance settings, calibrations, and all other preferences are saved in a profile file.
 In contrast, a position log file records the position of the current measurement tool at a point in
 time and includes only those supporting items necessary to replay the positions.
-    
+
 ===== Deleting Positions
 
 Recorded positions can be deleted selectively using the <<topic_position_manage, position management>>
 dialog, or can be completely deleted using either the management dialog or the *Delete Positions*
 item on the *Edit* menu.
-    
+
 ===== Managing Positions [[topic_position_manage]]
 
 ++++
@@ -1064,7 +1064,7 @@ measurement tool positions.
 * *Delete* - Deletes the position selected by the playback slider.
 * *Delete All* - Deletes all recorded positions.
 * *Load* - <<topic_position_save, Loads>> a position log file thereby replacing the currently recorded positions, if any.
-* *Save* - <<topic_positoin_save, Saves>> the currently recorded positions to a position log file.
+* *Save* - <<topic_position_save, Saves>> the currently recorded positions to a position log file.
 * *Save As* - <<topic_position_save, Saves>> the currently recorded positions to a position log file.
 * *Close* - Dismisses the dialog.
 
@@ -1122,7 +1122,7 @@ information, magnifier, and status bar.
     <area alt="Toolbar" shape="rect" coords="0,49,411,73" href="#topic_toolbar" />
     <area alt="Tool information" shape="rect" coords="0,74,411,239" href="#topic_tool_information_section" />
     <area alt="Screen information" shape="rect" coords="0,240,411,304" href="#topic_screen_information_section" />
-    <area alt="Magnifier" shape="rect" coords="0,305,411,551" href="#topic_manifier" />
+    <area alt="Magnifier" shape="rect" coords="0,305,411,551" href="#topic_magnifier" />
     <area alt="Status bar" shape="rect" coords="0,552,411,571" href="#topic_status_bar" />
 </map>
 <img src="images/Sections.png" width="411" height="572" vspace="10" alt="Program layout" usemap="#SectionMap">
@@ -1138,7 +1138,7 @@ is displayed in this section.
 <<topic_screen_information_section, Screen Information>> - The screen size and resolution are displayed in this
 section.
 
-<<topic_manifier, Magnifier>> - This section provides a magnified view of the area around the current measurement
+<<topic_magnifier, Magnifier>> - This section provides a magnified view of the area around the current measurement
 tool. In addition, this section provides the color of the pixel at the point of measurement.
 
 <<topic_status_bar, Status Bar>> - Program runtime information is displayed in this section.
@@ -1171,7 +1171,7 @@ image::images/Menubar.gif[Menu bar, 199, 20]
 |Record Position |*Ctrl+P*|<<topic_position_logging, Records the position>> of the current measurement tool.
 |Manage Positions|        |Displays the <<topic_position_logging, position management dialog>>.
 |Delete Positions|        |Deletes all recorded positions.
-|Preferences...  |        |Displays the <a href="Preferences.htm">preferences dialog</a>.
+|Preferences...  |        |Displays the <<topic_preferences, preferences dialog>>.
 |==============================
 
 .Tools Menu
@@ -1297,7 +1297,7 @@ two lines to form a protractor for measuring arbitrary angles on the screen.
 <img src="images/WindowIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Window tool">
 ++++
 <<topic_window_tool, Window Tool>> - Measures the window under the mouse cursor. Use this tool to measure and
-<<topic_screen_capture, capture>> windows and their child windows. 
+<<topic_screen_capture, capture>> windows and their child windows.
 
 Only one of the above measurement tools can be selected at a time. The following tools can be used in conjunction with the above tools.
 
@@ -1415,7 +1415,7 @@ component is between 0 and 0xFF inclusive.
 * *YCbCr* - The color is displayed as a luminance (Y) and two chrominance values (Cb and Cr).
 * *YIQ* - The color is displayed as a luminance (Y) and two chrominance values (Inphase, Quadrature). This format corresponds
 to that used in television broadcasting.
- 
+
 ===== Zoom and Freeze
 
 At the bottom of the magnifier is the zoom slider. This control sets the magnification factor between 1X and 32X.
@@ -1514,7 +1514,7 @@ Of course, the tool to use depends on the task at hand. Here are some general gu
 ++++
 <img src="images/PointIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Point tool">
 ++++
-<<topic_point_tools, Point Tool>> - The Point tool is a positional bookmark. Simply position a crosshair and it stays
+<<topic_point_tool, Point Tool>> - The Point tool is a positional bookmark. Simply position a crosshair and it stays
 where you leave it.
 +
 ++++
@@ -1549,7 +1549,7 @@ be selected by the Window tool.
 ++++
 <img src="images/RulerIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rulers">
 ++++
-<_topic_rulers, Rulers>> - Turn on the rulers whenever you would like a more analog means of measurement.
+<<topic_rulers, Rulers>> - Turn on the rulers whenever you would like a more analog means of measurement.
 +
 ++++
 <img src="images/GridIcon.gif" width="20" height="20" hspace="10" vspace="3" align="left" alt="Screen grid">
@@ -1573,16 +1573,19 @@ for measuring any rectangular object on the screen including images. In addition
 tool allows you to <<topic_screen_capture, capture>> to the clipboard the area of the screen it encloses.
 The <<topic_magnifier, magnifier>> can be used to accurately position the Rectangle tool <<topic_crosshair, crosshairs>>.
 
+[[task_measure_window]]
 Measure the size of a window:: The <<topic_window_tool, Window tool>> is the best choice for measuring any
 top level or child window on the screen. In addition to measurement, the Window tool allows you to
 <<topic_screen_capture, capture>> to the clipboard the contents of the selected window.
 
+[[task_arbitrary_capture]]
 Measure an arbitrary angle:: The <<topic_angle_tool, Angle tool>> is designed to measure arbitrary angles on the screen.
 This virtual protractor consists of three points that can be positioned anywhere on the screen and
 the resulting angle can be measured in either degrees or radians. The <<topic_magnifier, magnifier>> can be used to
 accurately position the <<topic_crosshair, crosshairs>< and fine control is available using the up/down buttons
 adjacent to each position text field.
 
+[[task_move_crosshair]]
 Move a crosshair one pixel::
 ++++
 <img src="images/KeyboardPosition.png" width="120" height="66" hspace="10" vspace="5" align="left" alt="Fine positioning">
@@ -1595,6 +1598,7 @@ the <<topic_magnifier, magnifier>> at a high magnification while dragging the cr
 
 *<<topic_resolution_calibration, Determine the accurate screen resolution>>*
 
+[[task_measure_screen_size_resolution]]
 Determine the size of the screen::
 ++++
 <img src="images/ScreenInfoSection.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Screen information section">
@@ -1609,6 +1613,7 @@ is identified in the section's frame.
 <br clear="left">
 ++++
 
+[[task_measure_pixel_color]]
 Determine the color of a pixel::
 ++++
 <img src="images/ColorDisplay.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Color display">
@@ -1634,7 +1639,7 @@ tool: profiles and position logs. The one you choose depends on exactly what you
     a profile file. These profiles can be loaded anytime to restore the configuration of all measurement
     tools. In addition, a profile can be specified to be <<topic_advanced_prefs, automatically loaded>>
     when Meazure is started.
-    
+
     Position Logs;; The position of the current measurement tool can be recorded in a position log.
     This log can be save to a position log file. A position log file differs from a profile file in
     the following way. A profile file is designed to save a complete snapshot of the Meazure program.
