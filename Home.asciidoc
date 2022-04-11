@@ -1466,96 +1466,187 @@ To perform a capture, select the Rectangle, Circle or Window tool, then select t
 
 == Tasks [[tasks]]
 
-to be written...
-
 === Customization Tasks [[task_customization]]
 
-to be written...
+Meazure can be customized in a variety of ways.
 
-==== Hiding a Section of the Program [[task_hide_section]]
+Hide a section of the program:: To hide a section of the program display select one of the section items on the *View* menu.
+For example, to hide the <<topic_screen_information_section, Screen Information Section>>,
+select the *Screen Info* item on the *View* menu. When a section is hidden, it remains
+hidden on subsequent runs of the program.
 
-to be written...
+Hide the popup data windows:: By default a data window is displayed next to measurement tool <<topic_crosshair, crosshairs</a> and
+the cursor (when the <<topic_cursor_tool, Cursor tool>> is selected). To turn off the display of these
+data windows, select the *Preferences* item on the *Edit* menu. Select the *Tools* tab on the
+Preferences dialog. At the bottom of the dialog, uncheck the box labeled *Show popup data windows*.
 
-==== Hiding the Floating Data Windows [[task_hide_data_windows]]
+*<<topic_tools_prefs, Change the colors of the crosshairs>>*
 
-to be written...
+*<<topic_tools_prefs, Change the opacity of the crosshairs and popup data windows>>*
 
-==== Changing the Colors of the Crosshairs [[task_crosshair_color]]
+*<<topic_tools_prefs, Change the color of measurement tool lines>>*
 
-to be written...
+*<<topic_rulers, Change the position of the rulers>>*
 
-==== Changing the Color of the Measurement Tool Lines [[task_line_color]]
+*<<topic_ruler_prefs, Change the colors of the rulers>>*
 
-to be written...
+*<<topic_ruler_prefs, Change the opacity of the rulers>>*
 
-==== Changing the Position of the Rulers [[task_ruler_position]]
+*<<topic_resolution_calibration, Use a different screen resolution>>*
 
-to be written...
+*<<topic_precision_prefs, Change the number of decimal places displayed>>*
 
-==== Changing the Colors of the Rulers [[task_ruler_color]]
-
-to be written...
-
-==== Using a Difference Screen Resolution [[task_resolutions]]
-
-to be written...
+*<<topic_custom_units, Create a custom set of measurement units>>*
 
 === Measurement Tasks [[task_measurement]]
 
-to be written...
+One of the primary roles of Meazure is to allow you to easily measure points and objects on the screen.
+Below are some common measurement tasks.
 
-==== Selecting a Measurement Tool [[task_select_tool]]
+Select a measurement tool:: Meazure provides a variety of tools for measuring and capturing the screen.
+Of course, the tool to use depends on the task at hand. Here are some general guidelines for selecting a tool.
++
+++++
+<img src="images/CursorIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Cursor tool">
+++++
+<<topic_cursor_tool, Cursor Tool>> - If you want to track the position of the cursor, this is the tool to use.
++
+++++
+<img src="images/PointIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Point tool">
+++++
+<<topic_point_tools, Point Tool>> - The Point tool is a positional bookmark. Simply position a crosshair and it stays
+where you leave it.
++
+++++
+<img src="images/LineIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Line tool">
+++++
+<<topic_line_tool, Line Tool>> - If you need to measure the distance between any two points on the screen, use the
+Line tool. The Line tool is also the best choice for measuring the angle of a line.
++
+++++
+<img src="images/RectIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rectangle tool">
+++++
+<<topic_rectangle_tool, Rectangle Tool>> - The two primary uses for the Rectangle tool are to measure objects on the
+screen such as images, and to <<topic_screen_capture, capture>> arbitrary portions of the screen to the clipboard.
++
+++++
+<img src="images/CircleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Circle tool">
+++++
+<<topic_circle_tool, Circle Tool>> - The primary use for the Circle tool is measuring circular areas on online maps.
++
+++++
+<img src="images/AngleIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Angle tool">
+++++
+<<topic_angle_tool, Angle Tool>> - Use this tool as a protractor to measure arbitrary angles on the screen.
++
+++++
+<img src="images/WindowIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Window tool">
+++++
+<<topic_window_tool, Window Tool>> - Use this tool to get the dimensions of top level and child windows, and
+<<topic_screen_capture, capture>> their contents to the clipboard. Use the Rectangle tool for objects that cannot
+be selected by the Window tool.
++
+++++
+<img src="images/RulerIcon.gif" width="20" height="20" hspace="10" vspace="5" align="left" alt="Rulers">
+++++
+<_topic_rulers, Rulers>> - Turn on the rulers whenever you would like a more analog means of measurement.
++
+++++
+<img src="images/GridIcon.gif" width="20" height="20" hspace="10" vspace="3" align="left" alt="Screen grid">
+++++
+<<topic_grid, Screen Grid>> The screen grid can aid in aligning objects on the screen and as a guide for
+freehand drawing.
 
-to be written...
+Measure the position of a point on the screen:: The easiest ways to measure the location of a point on the
+screen is to use either the <<topic_cursor_tool, Cursor tool>> or the <<topic_point_tool, Point tool>>.
+For a quick reading of the position choose the Cursor tool. If you need to mark the position for future reference,
+choose the Point tool. The <<topic_magnifier, magnifier>> can be used to accurately position the cursor or the
+Point tool <<topic_crosshair, crosshair>>.
 
-==== Measuring the Position of a Point [[task_measure_point]]
+Measure the distance between two points:: The <<topic_line_tool, Line tool>> makes it easy to measure the
+distance between two points on the screen. In addition, the angle of the line connecting the points and the
+bounding rectangle can also be measured using the Line tool. The <<topic_magnifier, magnifier>> can be used to
+accurately position the Line tool <<topic_crosshair, crosshairs>>.
 
-to be written...
+Measure the size of an image on the screen:: The <<topic_rectangle_tool, Rectangle tool>> is the best choice
+for measuring any rectangular object on the screen including images. In addition to measurement, the Rectangle
+tool allows you to <<topic_screen_capture, capture>> to the clipboard the area of the screen it encloses.
+The <<topic_magnifier, magnifier>> can be used to accurately position the Rectangle tool <<topic_crosshair, crosshairs>>.
 
-==== Measuring the Distance Between Two Points [[task_measure_distance]]
+Measure the size of a window:: The <<topic_window_tool, Window tool>> is the best choice for measuring any
+top level or child window on the screen. In addition to measurement, the Window tool allows you to
+<<topic_screen_capture, capture>> to the clipboard the contents of the selected window.
 
-to be written...
+Measure an arbitrary angle:: The <<topic_angle_tool, Angle tool>> is designed to measure arbitrary angles on the screen.
+This virtual protractor consists of three points that can be positioned anywhere on the screen and
+the resulting angle can be measured in either degrees or radians. The <<topic_magnifier, magnifier>> can be used to
+accurately position the <<topic_crosshair, crosshairs>< and fine control is available using the up/down buttons
+adjacent to each position text field.
 
-==== Measuring the Size of an Image [[task_measure_image]]
+Move a crosshair one pixel::
+++++
+<img src="images/KeyboardPosition.png" width="120" height="66" hspace="10" vspace="5" align="left" alt="Fine positioning">
+++++
+There are four methods for making fine adjustments to the position of a <<topic_crosshair, crosshair>>. The first method
+is to use the up/down buttons adjacent to the position text fields. These change the associated position by a one pixel
+per click. The second method is to press *Ctrl-1*, *Ctrl-2* or *Ctrl-3* and an arrow key. The number represents the position
+to move. The third method is to enter a position value directly into the position text fields. The fourth method is to use
+the <<topic_magnifier, magnifier>> at a high magnification while dragging the crosshair to the desired location.
 
-to be written...
+*<<topic_resolution_calibration, Determine the accurate screen resolution>>*
 
-==== Measuring the Size of a Window [[task_measure_window]]
+Determine the size of the screen::
+++++
+<img src="images/ScreenInfoSection.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Screen information section">
+++++
+The <<topic_screen_information_section, Screen Information section>> on the Meazure window provides
+the size and resolution of the display screen(s). If this section is not visible, ensure that the
+*Screen Info* item on the *View* menu is checked. If there are multiple screens attached to the
+system, the Screen Information section displays the information for the screen containing an
+active measurement object such as a crosshair. The screen for which information is being displayed
+is identified in the section's frame.
+++++
+<br clear="left">
+++++
 
-to be written...
+Determine the color of a pixel::
+++++
+<img src="images/ColorDisplay.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Color display">
+++++
+The bottom portion of the <<topic_magnifier, magnifier>> contains a color readout. This readout
+consists of a color swatch and color value. The color represents the pixel under the cursor or at the
+center of the <<topic_crosshair, crosshair>> depending on the current measurement tool. The color
+value can be selected and copied to the clipboard using the standard clipboard menu items in the
+*Edit* menu.
+++++
+<br clear="left">
+++++
 
-==== Measuring an Arbitrary Angle [[task_measure_angle]]
+Changing coordinate systems:: Meazure provides two ways to change the coordinate system used for measurements.
+First, the <<topic_inverting_y, y-axis can be inverted>> so that the origin of the coordinate system is at
+the bottom of the screen with the y-axis pointing up. Second, the <<topic_moving_origin, origin>> of the
+coordinate system can be moved to a new position.
 
-to be written...
+Save the position of a measurement tool:: There are two ways to save the position of a measurement
+tool: profiles and position logs. The one you choose depends on exactly what you are trying to save.
 
-==== Moving a Crosshair One Pixel [[task_move_crosshair]]
-
-to be written...
-
-==== Determining the Size and Resolution of the Screen [[task_measure_screen_size_resolution]]
-
-to be written...
-
-==== Determining the Color of a Pixel [[task_measure_pixel_color]]
-
-to be written...
-
-==== Changing Coordinate Systems [[task_change_coord_system]]
-
-to be written...
-
-==== Saving the Position of a Measurement Tool [[task_save_positions]]
-
-to be written...
+    Profiles;; The positions and display characteristics of all measurement tools can be saved to
+    a profile file. These profiles can be loaded anytime to restore the configuration of all measurement
+    tools. In addition, a profile can be specified to be <<topic_advanced_prefs, automatically loaded>>
+    when Meazure is started.
+    
+    Position Logs;; The position of the current measurement tool can be recorded in a position log.
+    This log can be save to a position log file. A position log file differs from a profile file in
+    the following way. A profile file is designed to save a complete snapshot of the Meazure program.
+    That is, all tool positions, appearance settings, calibrations, and all other preferences are
+    saved in a profile file. In contrast, a position log file records the position of the current
+    measurement tool at a point in time and includes only those supporting items necessary to replay
+    the positions.
 
 === Screen Capture Tasks [[task_capture]]
 
-to be written...
+Meazure makes it easy to capture portions of the screen to the clipboard.
 
-==== Capturing an Arbitrary Portion of the Screen [[task_arbitrary_capture]]
+*<<topic_screen_capture, Capture an arbitrary portion of the screen>>*
 
-to be written...
-
-==== Capturing the Content of a Window [[task_window_capture]]
-
-to be written...
+*<<topic_screen_capture, Capture the contents of a window>>*
