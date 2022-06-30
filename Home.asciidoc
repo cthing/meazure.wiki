@@ -176,15 +176,15 @@ remembers which sections have been hidden so that they remain hidden in subseque
 
 *Toolbar* - toggles the display of program <<topic_toolbar, toolbar>>.
 
-image::images/AppNoToolbar.png[Toolbar hidden, 237, 583]
+image::images/AppNoToolbar.png[Toolbar hidden, 237, 587]
 
 *Tool Info* - toggles the display of the <<topic_tool_information_section, tool information section>>.
 
-image::images/AppNoToolInfo.png[Tool info hidden, 237, 435]
+image::images/AppNoToolInfo.png[Tool info hidden, 236, 439]
 
 *Screen Info* - toggles the display of the <<topic_screen_information_section, screen information section>>.
 
-image::images/AppNoScreenInfo.png[Screen info hidden, 236, 542]
+image::images/AppNoScreenInfo.png[Screen info hidden, 236, 546]
 
 *Magnifier* - toggles the display of the <<topic_magnifier, magnifier window>>.
 
@@ -192,7 +192,7 @@ image::images/AppNoMag.png[Magnifier hidden, 236, 348]
 
 *Status Bar* - toggles the display of the <<topic_status_bar, status bar>>.
 
-image::images/AppNoStatus.png[Status bar hidden, 237, 589]
+image::images/AppNoStatus.png[Status bar hidden, 237, 593]
 
 *Collapse/Expand* - Hides all sections to provide a minimal visual footprint. If hidden, restores the original section layout.
 
@@ -226,10 +226,9 @@ each set of units.
 
 image::images/CalibrationPref.png[Resolution calibration, 346, 307]
 
-Meazure obtains position information from the computer operating system. This information is reported to
-Meazure in pixel units. To display measurements in <<topic_measurement_units, units>> other than pixels,
-Meazure must convert from pixels using the screen resolution. By default, Meazure uses the screen
-resolution reported by the operating system. However, this value is inaccurate because it does not reflect
+To display measurements in <<topic_measurement_units, units>> other than pixels, Meazure must convert from
+pixels using the screen resolution. Meazure assumes that the screen resolution is the operating system
+default of 96 pixels per inch. However, this value is inaccurate because it does not reflect
 the physical dimensions of your display screen(s). Meazure allows you manually determine an accurate
 resolution for each display screen connected to your system. It is highly recommended that you calibrate
 Meazure the first time you use it and anytime you change a screen's pixel dimensions (e.g. going from
@@ -242,7 +241,7 @@ The resolution calibration panel displays the calibration state for the screen o
 In a multiple screen environment, the calibration panel must be dragged to the screen whose resolution
 is to be calibrated. The identification of the screen is displayed with the title of the calibration panel frame.
 
-The resolution calibration panel allows you to select whether to use the operating system values for the
+The resolution calibration panel allows you to select whether to use the operating system default for the
 horizontal and vertical screen resolutions or to use a manual setting of these values. It is highly
 recommended that you select the manual setting. Before describing the calibration process, the following
 terms need to be defined:
@@ -938,7 +937,7 @@ To select the rulers choose the *Rulers* item on the *Tools* menu or click on th
 ==== Screen Grid [[topic_grid]]
 
 ++++
-<img src="images/Grid.png" width="200" height="340" hspace="10" vspace="5" align="left" alt="Screen grid">
+<img src="images/Grid.png" width="200" height="431" hspace="10" vspace="5" align="left" alt="Screen grid">
 ++++
 A rectangular grid can be overlaid on the screen to assist in measuring. The grid will not effect mouse cursor
 interaction with other windows. The <<topic_grid_spacing, size of the grid>> rectangles can be adjusted by
@@ -1010,7 +1009,7 @@ to a file.
 ===== Saving and Loading Positions [[topic_position_save]]
 
 ++++
-<img src="images/PositionSave.png" width="350" height="253" hspace="10" vspace="5" align="left" alt="Position save dialog">
+<img src="images/PositionSave.png" width="350" height="309" hspace="10" vspace="5" align="left" alt="Position save dialog">
 ++++
 Once one or more positions have been recorded they can be saved to a position log file.
 To save the recorded positions select either the *Save Positions* or *Save Positions As*
@@ -1227,6 +1226,8 @@ Status Bar       |         |Hides or displays the specified <<topic_program_layo
 |Invert Y        |         |Moves the origin and inverts the direction of the y-axis
                             so that the positive y direction is up from the lower
                             left of the screen.
+|Supplemental Angle|       |Changes the angle display from showing the included angle to showing the supplemental angle.
+                            The supplemental angle added to the included angle equals 180 degrees.
 |Set Origin      |*Ctrl+A* |Sets the origin of the measurement coordinate system to the position
                             of the current measurement tool.
 |Reset Origin    |         |Resets the origin of the measurement coordinate system to its
@@ -1308,7 +1309,7 @@ All toolbar items on the toolbar can also be selected using the *Tools* menu.
 ==== Tool Information Section [[topic_tool_information_section]]
 
 ++++
-<img src="images/ToolInfoSection.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Tool information section">
+<img src="images/ToolInfoSection.png" width="236" height="612" hspace="10" vspace="5" align="left" alt="Tool information section">
 ++++
 Measurement information for the currently selected tool is displayed in the Tool Information section. The name of
 the current measurement tool is displayed at the top of the section. Depending on the tool selected, various text fields
@@ -1342,7 +1343,7 @@ the currently selected display units.
 ==== Screen Information Section [[topic_screen_information_section]]
 
 ++++
-<img src="images/ScreenInfoSection.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Screen information section">
+<img src="images/ScreenInfoSection.png" width="236" height="612" hspace="10" vspace="5" align="left" alt="Screen information section">
 ++++
 The size and resolution of the screen is displayed in the Screen Information section. In a multiple screen
 environment, the information displayed is for the screen containing the measurement tool crosshair or
@@ -1353,7 +1354,7 @@ the section's frame.
 
 *Rx, Ry* - Horizontal and vertical resolution of the screen
 
-By default the screen resolution shown is that reported by the operating system.
+By default the screen resolution shown is the default for the operating system (96 DPI).
 In addition to displaying the screen resolution, Meazure uses the values to
 convert measurements from pixels to other units. The operating system values for
 screen resolution are inaccurate and should overridden using the
@@ -1370,7 +1371,7 @@ the upper right corner of the section. Pressing this button displays the resolut
 ==== Magnifier [[topic_magnifier]]
 
 ++++
-<img src="images/Magnifier.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Magnifier">
+<img src="images/Magnifier.png" width="236" height="612" hspace="10" vspace="5" align="left" alt="Magnifier">
 ++++
 The magnifier provides a view of the area around a measurement tool. In addition, the color of the pixel
 at the center of the view is shown. There are three parts to the magnifier: the magnifier window, the color
@@ -1397,16 +1398,51 @@ submenu on the *View* menu.
 <br clear="left">
 ++++
 
+Color Space Formats
+
 * *RGB* - The color is displayed as separate red, green, and blue components each as a value between 0 and 255 inclusive.
 * *#RRGGBB* - The color is displayed as a single six digit hexadecimal number where the first two digits are the red
 component, the next two digits are the green component and the last two digits are the blue component. The value of each
 component is between 0 and 0xFF inclusive.
 * *CMY* - The color is displayed as separate cyan, magenta, and yellow components each as a value between 0 and 255 inclusive.
-* *CMYK* - The color is displayed as separate cyan, magenta, yellow, and black components.
-* *HSL* - The color is displayed as hue, saturation, and lightness values.
-* *YCbCr* - The color is displayed as a luminance (Y) and two chrominance values (Cb and Cr).
+* *CMYK* - The color is displayed as separate cyan, magenta, yellow, and black components. The value of each component is
+between 0 and 255 inclusive.
+* *HSL* - The color is displayed as hue, saturation, and lightness values. The hue value is in degrees between 0 inclusive
+and 360 exclusive. The saturation and lightness values are percentages between 0 and 100 inclusive.
+* *YCbCr* - The color is displayed as a luminance (Y) and two chrominance values (Cb and Cr). The luminance value is between
+0 and 235 inclusive. The two chrominance values are between 0 and 240 inclusive.
 * *YIQ* - The color is displayed as a luminance (Y) and two chrominance values (Inphase, Quadrature). This format corresponds
-to that used in television broadcasting.
+to that used in NTSC television broadcasting. The luminance value is between 0 and 255 inclusive. The in-phase value is between
+-152 and 152 inclusive. The quadrature value is between -133 and 133 inclusive.
+
+Color Matching Formats [[topic_color_matching_formats]]
+
+* *Extended Name* - Displays the best match of the current color to the
+https://www.w3.org/wiki/CSS/Properties/color/keywords#Extended_colors[extended web colors]. The name of the best matched
+extended web color is displayed and the color swatch shows that color. The match is performed using the
+https://en.wikipedia.org/wiki/Color_difference#CIEDE2000[CIEDE2000] color difference algorithm.
+* *Extended #RRGGBB* - Displays the best match of the current color to the
+https://www.w3.org/wiki/CSS/Properties/color/keywords#Extended_colors[extended web colors]. The hexadecimal number representing
+the best matched extended web color is displayed and the color swatch shows that color. The match is performed using the
+https://en.wikipedia.org/wiki/Color_difference#CIEDE2000[CIEDE2000] color difference algorithm.
+* *Basic Name* - Displays the best match of the current color to the
+https://www.w3.org/wiki/CSS/Properties/color/keywords#Basic_Colors[basic web colors]. The name of the best matched basic
+web color is displayed and the color swatch shows that color. The match is performed using the
+https://en.wikipedia.org/wiki/Color_difference#CIEDE2000[CIEDE2000] color difference algorithm.
+* *Basic #RRGGBB* - Displays the best match of the current color to the
+https://www.w3.org/wiki/CSS/Properties/color/keywords#Basic_Colors[basic web colors]. The hexadecimal number representing the
+best matched basic web color is displayed and the color swatch shows that color. The match is performed using the
+https://en.wikipedia.org/wiki/Color_difference#CIEDE2000[CIEDE2000] color difference algorithm.
+
+The color values can be copied to the clipboard by pressing the button with the clipboard icon immediately to the right of
+the color swatch.
+
+All color values are read from the screen in the RGB color space. Display of the color in formats other than RGB is done using
+conversion formulas. The formulas used can be seen in the Meazure
+https://github.com/cthing/meazure/blob/master/src/meazure/graphics/Colors.cpp[Colors.cpp] source file and references for these
+formulas are listed in the comments in the
+https://github.com/cthing/meazure/blob/master/src/meazure/graphics/Colors.h[Colors.h] source file. For the color matching formats,
+the color displayed is the best match <b>not the actual color</b>.
 
 ===== Zoom and Freeze
 
@@ -1593,7 +1629,7 @@ the <<topic_magnifier, magnifier>> at a high magnification while dragging the cr
 [[task_measure_screen_size_resolution]]
 Determine the size of the screen::
 ++++
-<img src="images/ScreenInfoSection.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Screen information section">
+<img src="images/ScreenInfoSection.png" width="236" height="612" hspace="10" vspace="5" align="left" alt="Screen information section">
 ++++
 The <<topic_screen_information_section, Screen Information section>> on the Meazure window provides
 the size and resolution of the display screen(s). If this section is not visible, ensure that the
@@ -1608,13 +1644,19 @@ is identified in the section's frame.
 [[task_measure_pixel_color]]
 Determine the color of a pixel::
 ++++
-<img src="images/ColorDisplay.png" width="236" height="608" hspace="10" vspace="5" align="left" alt="Color display">
+<img src="images/ColorDisplay.png" width="236" height="612" hspace="10" vspace="5" align="left" alt="Color display">
 ++++
 The bottom portion of the <<topic_magnifier, magnifier>> contains a color readout. This readout
 consists of a color swatch and color value. The color represents the pixel under the cursor or at the
 center of the <<topic_crosshair, crosshair>> depending on the current measurement tool. The color
-value can be selected and copied to the clipboard using the standard clipboard menu items in the
-*Edit* menu.
+value can be copied to the clipboard using the button with the clipboard icon immediately to the right
+of the color swatch.
+
+The color of a pixel can be matched to one of the
+https://www.w3.org/wiki/CSS/Properties/color/keywords#Extended_colors[web extended] or
+https://www.w3.org/wiki/CSS/Properties/color/keywords#Basic_Colors[web basic] colors defined
+by the W3C. See the description of the <<topic_color_matching_formats, color matching formats>>
+for details.
 ++++
 <br clear="left">
 ++++
